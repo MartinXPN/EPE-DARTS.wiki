@@ -12,7 +12,7 @@ The experiments below suggest that the approach for selecting a good architectur
 
 # Experiments (CIFAR-100)
 0.0 [DARTS search space]         -> [Softmax] ->     no initialization    -> [DARTS]  -> [Full-train on CIFAR-100] => (top-2) 0.82830
-0.1 [NasBench-201 search space]  -> [Softmax] ->     no initialization    -> [DARTS]  -> [Full-train on CIFAR-100] => (top-2)  <------- IN PROGRESS (474 epoch: 0.81640)
+0.1 [NasBench-201 search space]  -> [Softmax] ->     no initialization    -> [DARTS]  -> [Full-train on CIFAR-100] => (top-2)  <------- IN PROGRESS (539 epoch: 0.83170)
 
 1.  [DARTS search space]         -> [Softmax] -> [EPE-NAS initialization] -> no DARTS -> [Full-train on CIFAR-100] => (top-2) 0.81730
 2.  [DARTS search space]         -> [EntMax]  -> [EPE-NAS initialization] -> no DARTS -> [Full-train on CIFAR-100] => (top-2) 0.81730
