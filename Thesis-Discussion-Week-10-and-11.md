@@ -12,7 +12,7 @@ The experiments below suggest that the approach for selecting a good architectur
 
 # Experiments (CIFAR-100)
 0.0 [DARTS search space]         -> [Softmax] ->     no initialization    -> [DARTS]  -> [Full-train on CIFAR-100] => (top-2) 0.82830
-0.1 [NasBench-201 search space]  -> [Softmax] ->     no initialization    -> [DARTS]  -> [Full-train on CIFAR-100] => (top-2)  <------- IN PROGRESS (539 epoch: 0.83170)
+0.1 [NasBench-201 search space]  -> [Softmax] ->     no initialization    -> [DARTS]  -> [Full-train on CIFAR-100] => (top-2) 0.83530
 
 1.  [DARTS search space]         -> [Softmax] -> [EPE-NAS initialization] -> no DARTS -> [Full-train on CIFAR-100] => (top-2) 0.81730
 2.  [DARTS search space]         -> [EntMax]  -> [EPE-NAS initialization] -> no DARTS -> [Full-train on CIFAR-100] => (top-2) 0.81730
@@ -128,6 +128,8 @@ CUDA_VISIBLE_DEVICES=1 python augment.py --name baseline-nas-bench-cifar100 --da
 			[('nor_conv_3x3', 0), ('nor_conv_1x1', 3)], 
 			[('nor_conv_1x1', 1), ('avg_pool_3x3', 0)]], 
 	reduce_concat=range(2, 6))" --batch_size 64 --workers 4
+
+---> Final Best Prec@1 = 0.83530
 ```
 
 ##### 1 and 2. **DONE** `intel14v1 tmux -t 0` (apparently the best scores were obtained with the same alphas)
