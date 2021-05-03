@@ -42,7 +42,7 @@ The experiments below suggest that the approach for selecting a good architectur
 
 ## Experiments running right now
 
-* 0.0 **DONE** `intel14v1 tmux -t 0`
+##### 0.0 **DONE** `intel14v1 tmux -t 0`
 ```bash
 CUDA_VISIBLE_DEVICES=0 python search.py --name baseline-darts-search-cifar100 --dataset cifar100 --search_space darts --sparsity 1 --batch_size 42 --workers 4
 ```
