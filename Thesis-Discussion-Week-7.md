@@ -45,7 +45,7 @@ Use DARTS- source code as they have a comprehensive benchmarks code for both DAR
 
 |  Cifar-10 alphas are initialized from a normal distribution  | Cifar-10 alphas are initialized from a uniform[0; 1) distribution | Cifar-100 alphas are initialized from a normal distrubution  |
 | :----------------------------------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: |
-| ![](https://imgur.com/ngJ2IeV) | ![](https://imgur.com/TW5D5Pu) | ![](https://imgur.com/Wvnrp45) |
+| ![](https://imgur.com/ngJ2IeV.png) | ![](https://imgur.com/TW5D5Pu.png) | ![](https://imgur.com/Wvnrp45.png) |
 
 Red line: Maximum score up to that point
 
