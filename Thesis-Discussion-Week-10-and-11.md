@@ -1,3 +1,5 @@
+The experiments below suggest that the approach for selecting a good architecture proposed in [RETHINKING ARCHITECTURE SELECTION IN DIFFERENTIABLE NAS](https://openreview.net/pdf?id=PKubaeJkw3) might be very helpful.
+
 # Experiments
 
 * Search training: https://wandb.ai/martin97/search-epe-darts
