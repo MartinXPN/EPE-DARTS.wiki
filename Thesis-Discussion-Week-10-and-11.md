@@ -615,23 +615,12 @@ Genotype(
 4. [NasBench-201 search space]    [Entmax]   (sparsity=4)
 
 
-<!-- 
-```python
-import torch
-from epe_darts import genotypes as gt
-
-alpha_normal, alpha_reduce = torch.load('initial_alphas/best-sparsity1.pt')
-normal = gt.parse(alpha_normal, search_space='darts', k=2, algorithm='top-k')
-reduce = gt.parse(alpha_reduce, search_space='darts', k=2, algorithm='top-k')
-concat = range(2, 6)
-gt.Genotype(normal=normal, normal_concat=concat, reduce=reduce, reduce_concat=concat)
-​``` -->
-
-
 ##### 1. **DONE** `intel14v1 tmux -t 0`
-​```bash
+
+```bash
 CUDA_VISIBLE_DEVICES=0 python epe_search.py --dataset cifar100 --nb_architectures 400 --batch_size 42 --nb_weight_samples 15 --search_space darts --sparsity 1 - random_search
 ```
+
 ```python
 # select top-k = 2
 Genotype(
