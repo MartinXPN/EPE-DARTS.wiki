@@ -60,4 +60,6 @@ CUDA_VISIBLE_DEVICES=0 python augment.py --name epe-postinit-nas-bench-cifar100 
 			[('nor_conv_1x1', 0)], 
 			[('skip_connect', 2), ('nor_conv_3x3', 3)]], 
 	reduce_concat=range(2, 6))" --batch_size 64 --workers 4
+
+---> Final Best Prec@1 = 0.83030
 ```
