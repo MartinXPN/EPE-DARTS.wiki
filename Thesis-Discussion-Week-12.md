@@ -1,8 +1,8 @@
-# TODO
+# DARTS initialization, EPE-NAS architecture choice
 * Train DARTS supernet
 * Select sparse architecture based on EPE-NAS score
-    * Fix alphas to be a uniform distribution and not train it at all
-    * Let alphas to be trained as in vanilla DARTS
+    * Let alphas be trained as in vanilla DARTS
+    * [TODO] Fix alphas to be a uniform distribution and not train it at all
 
 
 ### Running on shallow darts network (on `intel14v1 tmux -t 0`)
