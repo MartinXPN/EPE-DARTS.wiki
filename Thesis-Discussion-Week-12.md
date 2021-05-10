@@ -31,6 +31,8 @@ CUDA_VISIBLE_DEVICES=0 python augment.py --name epe-postinit-darts-cifar100 --da
 			[('sep_conv_5x5', 1), ('sep_conv_3x3', 2), ('max_pool_3x3', 3)], 
 			[('sep_conv_3x3', 3), ('sep_conv_3x3', 4)]], 
 	reduce_concat=range(2, 6))" --batch_size 64 --workers 4
+
+---> Final Best Prec@1 = 0.83140 (epoch 564)
 ```
 
 
