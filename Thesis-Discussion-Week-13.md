@@ -19,11 +19,17 @@ Run 20 experiments per each config:
 `# On c9 tmux -t 1`        && CUDA_VISIBLE_DEVICES=1 python search.py --name baseline-darts-search-cifar100-seed9 --dataset cifar100 --search_space darts --sparsity 1 --batch_size 42 --workers 4 --seed 9 --epochs 20 --alpha_lr 0.0008
 `# On intel14v2 tmux -t 0` && CUDA_VISIBLE_DEVICES=0 python search.py --name baseline-darts-search-cifar100-seed10 --dataset cifar100 --search_space darts --sparsity 1 --batch_size 42 --workers 4 --seed 10 --epochs 20 --alpha_lr 0.0008
 `# On intel14v2 tmux -t 1` && CUDA_VISIBLE_DEVICES=1 python search.py --name baseline-darts-search-cifar100-seed11 --dataset cifar100 --search_space darts --sparsity 1 --batch_size 42 --workers 4 --seed 11 --epochs 20 --alpha_lr 0.0008
-
 `# On intel14v1 tmux -t 0` && CUDA_VISIBLE_DEVICES=0 python search.py --name baseline-darts-search-cifar100-seed12 --dataset cifar100 --search_space darts --sparsity 1 --batch_size 42 --workers 4 --seed 12 --epochs 20 --alpha_lr 0.0008
 `# On intel14v1 tmux -t 1` && CUDA_VISIBLE_DEVICES=1 python search.py --name baseline-darts-search-cifar100-seed13 --dataset cifar100 --search_space darts --sparsity 1 --batch_size 42 --workers 4 --seed 13 --epochs 20 --alpha_lr 0.0008
 `# On intel14v2 tmux -t 0` && CUDA_VISIBLE_DEVICES=0 python search.py --name baseline-darts-search-cifar100-seed14 --dataset cifar100 --search_space darts --sparsity 1 --batch_size 42 --workers 4 --seed 14 --epochs 20 --alpha_lr 0.0008
 `# On intel14v2 tmux -t 1` && CUDA_VISIBLE_DEVICES=1 python search.py --name baseline-darts-search-cifar100-seed15 --dataset cifar100 --search_space darts --sparsity 1 --batch_size 42 --workers 4 --seed 15 --epochs 20 --alpha_lr 0.0008
 `# On c9 tmux -t 0`        && CUDA_VISIBLE_DEVICES=0 python search.py --name baseline-darts-search-cifar100-seed16 --dataset cifar100 --search_space darts --sparsity 1 --batch_size 42 --workers 4 --seed 16 --epochs 20 --alpha_lr 0.0008
 `# On c9 tmux -t 1`        && CUDA_VISIBLE_DEVICES=1 python search.py --name baseline-darts-search-cifar100-seed17 --dataset cifar100 --search_space darts --sparsity 1 --batch_size 42 --workers 4 --seed 17 --epochs 20 --alpha_lr 0.0008
+
+`# On intel14v1 tmux -t 0` && CUDA_VISIBLE_DEVICES=0 python search.py --name baseline-darts-search-cifar100-seed18 --dataset cifar100 --search_space darts --sparsity 1 --batch_size 42 --workers 4 --seed 18 --epochs 20 --alpha_lr 0.0008
+`# On intel14v1 tmux -t 1` && CUDA_VISIBLE_DEVICES=1 python search.py --name baseline-darts-search-cifar100-seed19 --dataset cifar100 --search_space darts --sparsity 1 --batch_size 42 --workers 4 --seed 19 --epochs 20 --alpha_lr 0.0008
+`# On intel14v2 tmux -t 0` && CUDA_VISIBLE_DEVICES=0 python search.py --name baseline-darts-search-cifar100-seed20 --dataset cifar100 --search_space darts --sparsity 1 --batch_size 42 --workers 4 --seed 20 --epochs 20 --alpha_lr 0.0008
+`# On intel14v2 tmux -t 1` && CUDA_VISIBLE_DEVICES=1 python search.py --name baseline-darts-search-cifar100-seed21 --dataset cifar100 --search_space darts --sparsity 1 --batch_size 42 --workers 4 --seed 21 --epochs 20 --alpha_lr 0.0008
+`# On c9 tmux -t 0`        && CUDA_VISIBLE_DEVICES=0 python search.py --name baseline-darts-search-cifar100-seed22 --dataset cifar100 --search_space darts --sparsity 1 --batch_size 42 --workers 4 --seed 22 --epochs 20 --alpha_lr 0.0008
+`# On c9 tmux -t 1`        && CUDA_VISIBLE_DEVICES=1 python search.py --name baseline-darts-search-cifar100-seed23 --dataset cifar100 --search_space darts --sparsity 1 --batch_size 42 --workers 4 --seed 23 --epochs 20 --alpha_lr 0.0008
 ```
