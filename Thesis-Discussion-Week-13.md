@@ -33,84 +33,42 @@ Run 20 experiments per each config:
 `# On c9 tmux -t 1`        && CUDA_VISIBLE_DEVICES=1 python search.py --name baseline-darts-search-cifar100-seed23 --dataset cifar100 --search_space darts --sparsity 1 --batch_size 42 --workers 4 --seed 23 --epochs 20 --alpha_lr 0.0008
 ```
 
+
+### Extracted best architectures
+```python
+[0] Genotype(normal=[[('skip_connect', 0), ('dil_conv_3x3', 1)], [('dil_conv_3x3', 1), ('sep_conv_3x3', 0)], [('skip_connect', 0), ('dil_conv_5x5', 2)], [('max_pool_3x3', 0), ('sep_conv_3x3', 2)]], normal_concat=range(2, 6), reduce=[[('avg_pool_3x3', 0), ('sep_conv_5x5', 1)], [('sep_conv_3x3', 0), ('skip_connect', 1)], [('sep_conv_3x3', 0), ('max_pool_3x3', 1)], [('avg_pool_3x3', 0), ('dil_conv_5x5', 4)]], reduce_concat=range(2, 6))
+[1] Genotype(normal=[[('dil_conv_3x3', 1), ('sep_conv_5x5', 0)], [('dil_conv_3x3', 2), ('dil_conv_3x3', 1)], [('skip_connect', 0), ('sep_conv_5x5', 3)], [('sep_conv_3x3', 0), ('sep_conv_3x3', 1)]], normal_concat=range(2, 6), reduce=[[('skip_connect', 0), ('skip_connect', 1)], [('avg_pool_3x3', 0), ('skip_connect', 2)], [('avg_pool_3x3', 1), ('max_pool_3x3', 0)], [('dil_conv_3x3', 4), ('skip_connect', 2)]], reduce_concat=range(2, 6))
+[2] Genotype(normal=[[('dil_conv_3x3', 0), ('sep_conv_5x5', 1)], [('sep_conv_3x3', 1), ('sep_conv_5x5', 2)], [('max_pool_3x3', 0), ('dil_conv_3x3', 1)], [('sep_conv_3x3', 3), ('skip_connect', 0)]], normal_concat=range(2, 6), reduce=[[('sep_conv_3x3', 1), ('avg_pool_3x3', 0)], [('max_pool_3x3', 0), ('sep_conv_5x5', 1)], [('sep_conv_5x5', 1), ('sep_conv_5x5', 0)], [('skip_connect', 1), ('sep_conv_5x5', 0)]], reduce_concat=range(2, 6))
+[3] Genotype(normal=[[('skip_connect', 0), ('sep_conv_5x5', 1)], [('skip_connect', 0), ('sep_conv_3x3', 2)], [('dil_conv_3x3', 1), ('sep_conv_5x5', 2)], [('sep_conv_5x5', 0), ('sep_conv_3x3', 2)]], normal_concat=range(2, 6), reduce=[[('dil_conv_5x5', 1), ('sep_conv_5x5', 0)], [('avg_pool_3x3', 0), ('dil_conv_3x3', 2)], [('avg_pool_3x3', 1), ('max_pool_3x3', 0)], [('skip_connect', 2), ('avg_pool_3x3', 0)]], reduce_concat=range(2, 6))
+[4] Genotype(normal=[[('skip_connect', 1), ('skip_connect', 0)], [('skip_connect', 0), ('sep_conv_3x3', 2)], [('sep_conv_3x3', 3), ('dil_conv_5x5', 2)], [('sep_conv_3x3', 3), ('dil_conv_5x5', 2)]], normal_concat=range(2, 6), reduce=[[('max_pool_3x3', 1), ('sep_conv_5x5', 0)], [('skip_connect', 0), ('dil_conv_3x3', 2)], [('skip_connect', 1), ('sep_conv_5x5', 0)], [('avg_pool_3x3', 1), ('dil_conv_5x5', 3)]], reduce_concat=range(2, 6))
+[5] Genotype(normal=[[('sep_conv_5x5', 0), ('sep_conv_5x5', 1)], [('sep_conv_5x5', 0), ('skip_connect', 1)], [('sep_conv_3x3', 1), ('sep_conv_3x3', 3)], [('max_pool_3x3', 0), ('dil_conv_3x3', 3)]], normal_concat=range(2, 6), reduce=[[('max_pool_3x3', 0), ('sep_conv_5x5', 1)], [('dil_conv_3x3', 0), ('max_pool_3x3', 1)], [('skip_connect', 2), ('avg_pool_3x3', 0)], [('skip_connect', 2), ('skip_connect', 0)]], reduce_concat=range(2, 6))
+[6] Genotype(normal=[[('skip_connect', 0), ('skip_connect', 1)], [('sep_conv_3x3', 0), ('sep_conv_3x3', 2)], [('sep_conv_3x3', 3), ('skip_connect', 0)], [('skip_connect', 2), ('skip_connect', 0)]], normal_concat=range(2, 6), reduce=[[('dil_conv_3x3', 0), ('dil_conv_3x3', 1)], [('sep_conv_3x3', 2), ('avg_pool_3x3', 0)], [('sep_conv_5x5', 0), ('dil_conv_5x5', 3)], [('dil_conv_3x3', 2), ('dil_conv_5x5', 3)]], reduce_concat=range(2, 6))
+[7] Genotype(normal=[[('skip_connect', 0), ('skip_connect', 1)], [('sep_conv_3x3', 0), ('sep_conv_3x3', 2)], [('sep_conv_3x3', 3), ('skip_connect', 0)], [('skip_connect', 2), ('skip_connect', 0)]], normal_concat=range(2, 6), reduce=[[('dil_conv_3x3', 0), ('dil_conv_3x3', 1)], [('sep_conv_3x3', 2), ('avg_pool_3x3', 0)], [('sep_conv_5x5', 0), ('dil_conv_5x5', 3)], [('dil_conv_3x3', 2), ('dil_conv_5x5', 3)]], reduce_concat=range(2, 6))
+[8] Genotype(normal=[[('dil_conv_5x5', 0), ('sep_conv_5x5', 1)], [('sep_conv_3x3', 0), ('sep_conv_3x3', 1)], [('dil_conv_3x3', 1), ('sep_conv_3x3', 2)], [('skip_connect', 0), ('dil_conv_3x3', 4)]], normal_concat=range(2, 6), reduce=[[('max_pool_3x3', 0), ('avg_pool_3x3', 1)], [('dil_conv_3x3', 1), ('skip_connect', 2)], [('skip_connect', 2), ('sep_conv_3x3', 1)], [('sep_conv_3x3', 1), ('dil_conv_5x5', 0)]], reduce_concat=range(2, 6))
+[9] Genotype(normal=[[('dil_conv_3x3', 1), ('sep_conv_5x5', 0)], [('dil_conv_3x3', 1), ('sep_conv_3x3', 2)], [('skip_connect', 0), ('skip_connect', 1)], [('sep_conv_3x3', 1), ('max_pool_3x3', 0)]], normal_concat=range(2, 6), reduce=[[('max_pool_3x3', 0), ('max_pool_3x3', 1)], [('avg_pool_3x3', 0), ('sep_conv_3x3', 2)], [('skip_connect', 0), ('skip_connect', 1)], [('max_pool_3x3', 1), ('sep_conv_5x5', 2)]], reduce_concat=range(2, 6))
+[10] Genotype(normal=[[('skip_connect', 0), ('sep_conv_3x3', 1)], [('sep_conv_3x3', 2), ('max_pool_3x3', 0)], [('max_pool_3x3', 0), ('sep_conv_3x3', 2)], [('sep_conv_5x5', 0), ('sep_conv_5x5', 3)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 0), ('skip_connect', 1)], [('skip_connect', 2), ('max_pool_3x3', 0)], [('dil_conv_3x3', 3), ('dil_conv_3x3', 2)], [('avg_pool_3x3', 0), ('dil_conv_3x3', 2)]], reduce_concat=range(2, 6))
+[11] Genotype(normal=[[('sep_conv_5x5', 1), ('max_pool_3x3', 0)], [('skip_connect', 0), ('sep_conv_5x5', 2)], [('sep_conv_3x3', 2), ('sep_conv_3x3', 1)], [('sep_conv_3x3', 1), ('avg_pool_3x3', 0)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 1), ('avg_pool_3x3', 0)], [('dil_conv_3x3', 2), ('max_pool_3x3', 0)], [('sep_conv_3x3', 1), ('max_pool_3x3', 0)], [('dil_conv_3x3', 2), ('skip_connect', 4)]], reduce_concat=range(2, 6))
+[12] Genotype(normal=[[('max_pool_3x3', 0), ('sep_conv_3x3', 1)], [('dil_conv_5x5', 2), ('sep_conv_5x5', 1)], [('sep_conv_3x3', 3), ('sep_conv_5x5', 0)], [('sep_conv_3x3', 0), ('sep_conv_3x3', 3)]], normal_concat=range(2, 6), reduce=[[('avg_pool_3x3', 0), ('max_pool_3x3', 1)], [('skip_connect', 2), ('avg_pool_3x3', 0)], [('avg_pool_3x3', 0), ('avg_pool_3x3', 1)], [('dil_conv_3x3', 1), ('skip_connect', 2)]], reduce_concat=range(2, 6))
+[13] Genotype(normal=[[('max_pool_3x3', 1), ('skip_connect', 0)], [('dil_conv_5x5', 0), ('dil_conv_3x3', 1)], [('sep_conv_5x5', 0), ('dil_conv_3x3', 1)], [('max_pool_3x3', 0), ('dil_conv_5x5', 2)]], normal_concat=range(2, 6), reduce=[[('avg_pool_3x3', 1), ('dil_conv_5x5', 0)], [('avg_pool_3x3', 0), ('sep_conv_5x5', 1)], [('skip_connect', 0), ('dil_conv_5x5', 3)], [('dil_conv_3x3', 0), ('skip_connect', 2)]], reduce_concat=range(2, 6))
+[14] Genotype(normal=[[('sep_conv_5x5', 1), ('skip_connect', 0)], [('sep_conv_3x3', 2), ('skip_connect', 0)], [('sep_conv_3x3', 1), ('dil_conv_5x5', 3)], [('dil_conv_5x5', 2), ('max_pool_3x3', 0)]], normal_concat=range(2, 6), reduce=[[('dil_conv_3x3', 0), ('sep_conv_5x5', 1)], [('sep_conv_3x3', 1), ('skip_connect', 0)], [('dil_conv_3x3', 3), ('dil_conv_5x5', 0)], [('skip_connect', 0), ('sep_conv_3x3', 1)]], reduce_concat=range(2, 6))
+[15] Genotype(normal=[[('sep_conv_5x5', 1), ('dil_conv_5x5', 0)], [('skip_connect', 0), ('skip_connect', 1)], [('sep_conv_3x3', 2), ('sep_conv_5x5', 3)], [('dil_conv_3x3', 4), ('sep_conv_3x3', 0)]], normal_concat=range(2, 6), reduce=[[('max_pool_3x3', 0), ('avg_pool_3x3', 1)], [('avg_pool_3x3', 0), ('dil_conv_5x5', 2)], [('dil_conv_5x5', 1), ('dil_conv_5x5', 2)], [('max_pool_3x3', 0), ('dil_conv_3x3', 2)]], reduce_concat=range(2, 6))
+[16] Genotype(normal=[[('sep_conv_5x5', 1), ('dil_conv_5x5', 0)], [('dil_conv_3x3', 1), ('sep_conv_3x3', 2)], [('sep_conv_3x3', 0), ('skip_connect', 1)], [('max_pool_3x3', 0), ('skip_connect', 1)]], normal_concat=range(2, 6), reduce=[[('max_pool_3x3', 1), ('dil_conv_5x5', 0)], [('dil_conv_5x5', 0), ('dil_conv_3x3', 2)], [('max_pool_3x3', 0), ('sep_conv_5x5', 1)], [('dil_conv_5x5', 4), ('sep_conv_3x3', 0)]], reduce_concat=range(2, 6))
+[17] Genotype(normal=[[('dil_conv_3x3', 1), ('skip_connect', 0)], [('dil_conv_3x3', 0), ('dil_conv_3x3', 2)], [('sep_conv_3x3', 1), ('skip_connect', 0)], [('max_pool_3x3', 0), ('sep_conv_3x3', 4)]], normal_concat=range(2, 6), reduce=[[('sep_conv_3x3', 1), ('max_pool_3x3', 0)], [('sep_conv_5x5', 0), ('skip_connect', 2)], [('max_pool_3x3', 1), ('dil_conv_3x3', 3)], [('dil_conv_3x3', 1), ('dil_conv_5x5', 4)]], reduce_concat=range(2, 6))
+[18] Genotype(normal=[[('sep_conv_3x3', 0), ('dil_conv_3x3', 1)], [('sep_conv_3x3', 1), ('skip_connect', 0)], [('sep_conv_3x3', 2), ('skip_connect', 0)], [('skip_connect', 0), ('sep_conv_5x5', 3)]], normal_concat=range(2, 6), reduce=[[('dil_conv_5x5', 1), ('max_pool_3x3', 0)], [('max_pool_3x3', 1), ('sep_conv_3x3', 0)], [('dil_conv_3x3', 2), ('max_pool_3x3', 0)], [('dil_conv_5x5', 3), ('max_pool_3x3', 0)]], reduce_concat=range(2, 6))
+[19] Genotype(normal=[[('skip_connect', 0), ('sep_conv_3x3', 1)], [('sep_conv_3x3', 0), ('dil_conv_5x5', 2)], [('max_pool_3x3', 0), ('sep_conv_3x3', 3)], [('sep_conv_3x3', 4), ('sep_conv_3x3', 2)]], normal_concat=range(2, 6), reduce=[[('max_pool_3x3', 0), ('dil_conv_3x3', 1)], [('dil_conv_3x3', 1), ('sep_conv_3x3', 0)], [('max_pool_3x3', 0), ('max_pool_3x3', 1)], [('sep_conv_5x5', 3), ('max_pool_3x3', 1)]], reduce_concat=range(2, 6))
+[20] Genotype(normal=[[('dil_conv_3x3', 1), ('sep_conv_5x5', 0)], [('skip_connect', 0), ('dil_conv_3x3', 2)], [('sep_conv_5x5', 1), ('skip_connect', 0)], [('avg_pool_3x3', 0), ('dil_conv_3x3', 4)]], normal_concat=range(2, 6), reduce=[[('dil_conv_5x5', 1), ('max_pool_3x3', 0)], [('sep_conv_5x5', 2), ('avg_pool_3x3', 0)], [('max_pool_3x3', 1), ('skip_connect', 3)], [('skip_connect', 0), ('dil_conv_5x5', 2)]], reduce_concat=range(2, 6))
+[21] Genotype(normal=[[('skip_connect', 0), ('sep_conv_5x5', 1)], [('skip_connect', 0), ('dil_conv_5x5', 1)], [('sep_conv_3x3', 0), ('dil_conv_5x5', 2)], [('dil_conv_3x3', 4), ('dil_conv_3x3', 1)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 0), ('skip_connect', 1)], [('skip_connect', 1), ('max_pool_3x3', 0)], [('dil_conv_5x5', 2), ('skip_connect', 1)], [('max_pool_3x3', 1), ('sep_conv_3x3', 2)]], reduce_concat=range(2, 6))
+[22] Genotype(normal=[[('sep_conv_5x5', 1), ('dil_conv_5x5', 0)], [('sep_conv_3x3', 2), ('skip_connect', 1)], [('sep_conv_5x5', 1), ('skip_connect', 0)], [('skip_connect', 0), ('dil_conv_5x5', 1)]], normal_concat=range(2, 6), reduce=[[('avg_pool_3x3', 0), ('sep_conv_5x5', 1)], [('dil_conv_3x3', 0), ('max_pool_3x3', 1)], [('avg_pool_3x3', 0), ('skip_connect', 2)], [('avg_pool_3x3', 1), ('dil_conv_3x3', 4)]], reduce_concat=range(2, 6))
+[23] Genotype(normal=[[('sep_conv_3x3', 0), ('sep_conv_3x3', 1)], [('sep_conv_3x3', 1), ('sep_conv_3x3', 2)], [('sep_conv_3x3', 1), ('max_pool_3x3', 3)], [('skip_connect', 0), ('dil_conv_3x3', 2)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 0), ('max_pool_3x3', 1)], [('dil_conv_3x3', 0), ('sep_conv_5x5', 2)], [('sep_conv_5x5', 2), ('avg_pool_3x3', 1)], [('max_pool_3x3', 1), ('avg_pool_3x3', 0)]], reduce_concat=range(2, 6))
+```
+
 ### Full train (100 epochs instead of 600):
 ```shell
-# [0] intel14v1 tmux -t 0
-CUDA_VISIBLE_DEVICES=0 python augment.py --name baseline-darts-cifar100-seed0 --dataset cifar100 --genotype "Genotype(
-	normal=[[('skip_connect', 0), ('dil_conv_3x3', 1)], 
-			[('dil_conv_3x3', 1), ('sep_conv_3x3', 0)], 
-			[('skip_connect', 0), ('dil_conv_5x5', 2)], 
-			[('max_pool_3x3', 0), ('sep_conv_3x3', 2)]], 
-	normal_concat=range(2, 6), 
-	reduce=[[('avg_pool_3x3', 0), ('sep_conv_5x5', 1)], 
-			[('sep_conv_3x3', 0), ('skip_connect', 1)], 
-			[('sep_conv_3x3', 0), ('max_pool_3x3', 1)], 
-			[('avg_pool_3x3', 0), ('dil_conv_5x5', 4)]], 
-	reduce_concat=range(2, 6))" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
-
-# [1] intel14v1 tmux -t 1
-CUDA_VISIBLE_DEVICES=1 python augment.py --name baseline-darts-cifar100-seed1 --dataset cifar100 --genotype "Genotype(
-	normal=[[('dil_conv_3x3', 1), ('sep_conv_5x5', 0)], 
-			[('dil_conv_3x3', 2), ('dil_conv_3x3', 1)], 
-			[('skip_connect', 0), ('sep_conv_5x5', 3)], 
-			[('sep_conv_3x3', 0), ('sep_conv_3x3', 1)]], 
-	normal_concat=range(2, 6), 
-	reduce=[[('skip_connect', 0), ('skip_connect', 1)], 
-			[('avg_pool_3x3', 0), ('skip_connect', 2)], 
-			[('avg_pool_3x3', 1), ('max_pool_3x3', 0)], 
-			[('dil_conv_3x3', 4), ('skip_connect', 2)]], 
-	reduce_concat=range(2, 6))" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
-
-# [2] intel14v2 tmux -t 0
-CUDA_VISIBLE_DEVICES=0 python augment.py --name baseline-darts-cifar100-seed2 --dataset cifar100 --genotype "Genotype(
-	normal=[[('dil_conv_3x3', 0), ('sep_conv_5x5', 1)], 
-			[('sep_conv_3x3', 1), ('sep_conv_5x5', 2)], 
-			[('max_pool_3x3', 0), ('dil_conv_3x3', 1)], 
-			[('sep_conv_3x3', 3), ('skip_connect', 0)]], 
-	normal_concat=range(2, 6), 
-	reduce=[[('sep_conv_3x3', 1), ('avg_pool_3x3', 0)], 
-			[('max_pool_3x3', 0), ('sep_conv_5x5', 1)], 
-			[('sep_conv_5x5', 1), ('sep_conv_5x5', 0)], 
-			[('skip_connect', 1), ('sep_conv_5x5', 0)]], 
-	reduce_concat=range(2, 6))" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
-
-# [3] intel14v2 tmux -t 1
-CUDA_VISIBLE_DEVICES=1 python augment.py --name baseline-darts-cifar100-seed3 --dataset cifar100 --genotype "Genotype(
-	normal=[[('skip_connect', 0), ('sep_conv_5x5', 1)], 
-			[('skip_connect', 0), ('sep_conv_3x3', 2)], 
-			[('dil_conv_3x3', 1), ('sep_conv_5x5', 2)], 
-			[('sep_conv_5x5', 0), ('sep_conv_3x3', 2)]], 
-	normal_concat=range(2, 6), 
-	reduce=[[('dil_conv_5x5', 1), ('sep_conv_5x5', 0)], 
-			[('avg_pool_3x3', 0), ('dil_conv_3x3', 2)], 
-			[('avg_pool_3x3', 1), ('max_pool_3x3', 0)], 
-			[('skip_connect', 2), ('avg_pool_3x3', 0)]], 
-	reduce_concat=range(2, 6))" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
-
-# [4] c9 tmux -t 0
-CUDA_VISIBLE_DEVICES=0 python augment.py --name baseline-darts-cifar100-seed4 --dataset cifar100 --genotype "Genotype(
-	normal=[[('skip_connect', 1), ('skip_connect', 0)], 
-			[('skip_connect', 0), ('sep_conv_3x3', 2)], 
-			[('sep_conv_3x3', 3), ('dil_conv_5x5', 2)], 
-			[('sep_conv_3x3', 3), ('dil_conv_5x5', 2)]], 
-	normal_concat=range(2, 6), 
-	reduce=[[('max_pool_3x3', 1), ('sep_conv_5x5', 0)], 
-			[('skip_connect', 0), ('dil_conv_3x3', 2)], 
-			[('skip_connect', 1), ('sep_conv_5x5', 0)], 
-			[('avg_pool_3x3', 1), ('dil_conv_5x5', 3)]], 
-	reduce_concat=range(2, 6))" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
-
-# [5] c9 tmux -t 1
-CUDA_VISIBLE_DEVICES=1 python augment.py --name baseline-darts-cifar100-seed5 --dataset cifar100 --genotype "Genotype(
-	normal=[[('sep_conv_5x5', 0), ('sep_conv_5x5', 1)], 
-			[('sep_conv_5x5', 0), ('skip_connect', 1)], 
-			[('sep_conv_3x3', 1), ('sep_conv_3x3', 3)], 
-			[('max_pool_3x3', 0), ('dil_conv_3x3', 3)]], 
-	normal_concat=range(2, 6), 
-	reduce=[[('max_pool_3x3', 0), ('sep_conv_5x5', 1)], 
-			[('dil_conv_3x3', 0), ('max_pool_3x3', 1)], 
-			[('skip_connect', 2), ('avg_pool_3x3', 0)], 
-			[('skip_connect', 2), ('skip_connect', 0)]], 
-	reduce_concat=range(2, 6))" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
+`# [0] intel14v1 tmux -t 0` && CUDA_VISIBLE_DEVICES=0 python augment.py --name baseline-darts-cifar100-seed0 --dataset cifar100 --genotype "Genotype(normal=[[('skip_connect', 0), ('dil_conv_3x3', 1)], [('dil_conv_3x3', 1), ('sep_conv_3x3', 0)], [('skip_connect', 0), ('dil_conv_5x5', 2)], [('max_pool_3x3', 0), ('sep_conv_3x3', 2)]], normal_concat=range(2, 6), reduce=[[('avg_pool_3x3', 0), ('sep_conv_5x5', 1)], [('sep_conv_3x3', 0), ('skip_connect', 1)], [('sep_conv_3x3', 0), ('max_pool_3x3', 1)], [('avg_pool_3x3', 0), ('dil_conv_5x5', 4)]], reduce_concat=range(2, 6))" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
+`# [1] intel14v1 tmux -t 1` && CUDA_VISIBLE_DEVICES=1 python augment.py --name baseline-darts-cifar100-seed1 --dataset cifar100 --genotype "Genotype(normal=[[('dil_conv_3x3', 1), ('sep_conv_5x5', 0)], [('dil_conv_3x3', 2), ('dil_conv_3x3', 1)], [('skip_connect', 0), ('sep_conv_5x5', 3)], [('sep_conv_3x3', 0), ('sep_conv_3x3', 1)]], normal_concat=range(2, 6), reduce=[[('skip_connect', 0), ('skip_connect', 1)], [('avg_pool_3x3', 0), ('skip_connect', 2)], [('avg_pool_3x3', 1), ('max_pool_3x3', 0)], [('dil_conv_3x3', 4), ('skip_connect', 2)]], reduce_concat=range(2, 6))" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
+`# [2] intel14v2 tmux -t 0` && CUDA_VISIBLE_DEVICES=0 python augment.py --name baseline-darts-cifar100-seed2 --dataset cifar100 --genotype "Genotype(normal=[[('dil_conv_3x3', 0), ('sep_conv_5x5', 1)], [('sep_conv_3x3', 1), ('sep_conv_5x5', 2)], [('max_pool_3x3', 0), ('dil_conv_3x3', 1)], [('sep_conv_3x3', 3), ('skip_connect', 0)]], normal_concat=range(2, 6), reduce=[[('sep_conv_3x3', 1), ('avg_pool_3x3', 0)], [('max_pool_3x3', 0), ('sep_conv_5x5', 1)], [('sep_conv_5x5', 1), ('sep_conv_5x5', 0)], [('skip_connect', 1), ('sep_conv_5x5', 0)]], reduce_concat=range(2, 6))" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
+`# [3] intel14v2 tmux -t 1` && CUDA_VISIBLE_DEVICES=1 python augment.py --name baseline-darts-cifar100-seed3 --dataset cifar100 --genotype "Genotype(normal=[[('skip_connect', 0), ('sep_conv_5x5', 1)], [('skip_connect', 0), ('sep_conv_3x3', 2)], [('dil_conv_3x3', 1), ('sep_conv_5x5', 2)], [('sep_conv_5x5', 0), ('sep_conv_3x3', 2)]], normal_concat=range(2, 6), reduce=[[('dil_conv_5x5', 1), ('sep_conv_5x5', 0)], [('avg_pool_3x3', 0), ('dil_conv_3x3', 2)], [('avg_pool_3x3', 1), ('max_pool_3x3', 0)], [('skip_connect', 2), ('avg_pool_3x3', 0)]], reduce_concat=range(2, 6))" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
+`# [4] c9 tmux -t 0`        && CUDA_VISIBLE_DEVICES=0 python augment.py --name baseline-darts-cifar100-seed4 --dataset cifar100 --genotype "Genotype(normal=[[('skip_connect', 1), ('skip_connect', 0)], [('skip_connect', 0), ('sep_conv_3x3', 2)], [('sep_conv_3x3', 3), ('dil_conv_5x5', 2)], [('sep_conv_3x3', 3), ('dil_conv_5x5', 2)]], normal_concat=range(2, 6), reduce=[[('max_pool_3x3', 1), ('sep_conv_5x5', 0)], [('skip_connect', 0), ('dil_conv_3x3', 2)], [('skip_connect', 1), ('sep_conv_5x5', 0)], [('avg_pool_3x3', 1), ('dil_conv_5x5', 3)]], reduce_concat=range(2, 6))" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
+`# [5] c9 tmux -t 1`        && CUDA_VISIBLE_DEVICES=1 python augment.py --name baseline-darts-cifar100-seed5 --dataset cifar100 --genotype "Genotype(normal=[[('sep_conv_5x5', 0), ('sep_conv_5x5', 1)], [('sep_conv_5x5', 0), ('skip_connect', 1)], [('sep_conv_3x3', 1), ('sep_conv_3x3', 3)], [('max_pool_3x3', 0), ('dil_conv_3x3', 3)]], normal_concat=range(2, 6), reduce=[[('max_pool_3x3', 0), ('sep_conv_5x5', 1)], [('dil_conv_3x3', 0), ('max_pool_3x3', 1)], [('skip_connect', 2), ('avg_pool_3x3', 0)], [('skip_connect', 2), ('skip_connect', 0)]], reduce_concat=range(2, 6))" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
 ```
 
