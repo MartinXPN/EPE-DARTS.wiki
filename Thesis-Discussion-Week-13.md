@@ -71,13 +71,6 @@ Run 20 experiments per each config:
 `# [4] c9 tmux -t 0`        && CUDA_VISIBLE_DEVICES=0 python augment.py --name baseline-darts-cifar100-seed4 --dataset cifar100 --genotype "Genotype(normal=[[('skip_connect', 1), ('skip_connect', 0)], [('skip_connect', 0), ('sep_conv_3x3', 2)], [('sep_conv_3x3', 3), ('dil_conv_5x5', 2)], [('sep_conv_3x3', 3), ('dil_conv_5x5', 2)]], normal_concat=range(2, 6), reduce=[[('max_pool_3x3', 1), ('sep_conv_5x5', 0)], [('skip_connect', 0), ('dil_conv_3x3', 2)], [('skip_connect', 1), ('sep_conv_5x5', 0)], [('avg_pool_3x3', 1), ('dil_conv_5x5', 3)]], reduce_concat=range(2, 6))" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
 `# [5] c9 tmux -t 1`        && CUDA_VISIBLE_DEVICES=1 python augment.py --name baseline-darts-cifar100-seed5 --dataset cifar100 --genotype "Genotype(normal=[[('sep_conv_5x5', 0), ('sep_conv_5x5', 1)], [('sep_conv_5x5', 0), ('skip_connect', 1)], [('sep_conv_3x3', 1), ('sep_conv_3x3', 3)], [('max_pool_3x3', 0), ('dil_conv_3x3', 3)]], normal_concat=range(2, 6), reduce=[[('max_pool_3x3', 0), ('sep_conv_5x5', 1)], [('dil_conv_3x3', 0), ('max_pool_3x3', 1)], [('skip_connect', 2), ('avg_pool_3x3', 0)], [('skip_connect', 2), ('skip_connect', 0)]], reduce_concat=range(2, 6))" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
 
-`# [6] intel14v1 tmux -t 0` && CUDA_VISIBLE_DEVICES=0 python augment.py --name baseline-darts-cifar100-seed0 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
-`# [7] intel14v1 tmux -t 1` && CUDA_VISIBLE_DEVICES=1 python augment.py --name baseline-darts-cifar100-seed1 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
-`# [8] intel14v2 tmux -t 0` && CUDA_VISIBLE_DEVICES=0 python augment.py --name baseline-darts-cifar100-seed2 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
-`# [9] intel14v2 tmux -t 1` && CUDA_VISIBLE_DEVICES=1 python augment.py --name baseline-darts-cifar100-seed3 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
-`# [10] c9 tmux -t 0`       && CUDA_VISIBLE_DEVICES=0 python augment.py --name baseline-darts-cifar100-seed4 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
-`# [11] c9 tmux -t 1`       && CUDA_VISIBLE_DEVICES=1 python augment.py --name baseline-darts-cifar100-seed5 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
-
 
 `# [6] intel14v1 tmux -t 0` && CUDA_VISIBLE_DEVICES=0 python augment.py --name baseline-darts-cifar100-seed0 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
 `# [7] intel14v1 tmux -t 1` && CUDA_VISIBLE_DEVICES=1 python augment.py --name baseline-darts-cifar100-seed1 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
@@ -85,5 +78,14 @@ Run 20 experiments per each config:
 `# [9] intel14v2 tmux -t 1` && CUDA_VISIBLE_DEVICES=1 python augment.py --name baseline-darts-cifar100-seed3 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
 `# [10] c9 tmux -t 0`       && CUDA_VISIBLE_DEVICES=0 python augment.py --name baseline-darts-cifar100-seed4 --dataset cifar100 --genotype "Genotype(normal=[[('skip_connect', 0), ('sep_conv_3x3', 1)], [('sep_conv_3x3', 2), ('max_pool_3x3', 0)], [('max_pool_3x3', 0), ('sep_conv_3x3', 2)], [('sep_conv_5x5', 0), ('sep_conv_5x5', 3)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 0), ('skip_connect', 1)], [('skip_connect', 2), ('max_pool_3x3', 0)], [('dil_conv_3x3', 3), ('dil_conv_3x3', 2)], [('avg_pool_3x3', 0), ('dil_conv_3x3', 2)]], reduce_concat=range(2, 6))" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
 `# [11] c9 tmux -t 1`       && CUDA_VISIBLE_DEVICES=1 python augment.py --name baseline-darts-cifar100-seed5 --dataset cifar100 --genotype "Genotype(normal=[[('sep_conv_5x5', 1), ('max_pool_3x3', 0)], [('skip_connect', 0), ('sep_conv_5x5', 2)], [('sep_conv_3x3', 2), ('sep_conv_3x3', 1)], [('sep_conv_3x3', 1), ('avg_pool_3x3', 0)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 1), ('avg_pool_3x3', 0)], [('dil_conv_3x3', 2), ('max_pool_3x3', 0)], [('sep_conv_3x3', 1), ('max_pool_3x3', 0)], [('dil_conv_3x3', 2), ('skip_connect', 4)]], reduce_concat=range(2, 6))" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
+
+
+`# [00] intel14v1 tmux -t 0` && CUDA_VISIBLE_DEVICES=0 python augment.py --name baseline-darts-cifar100-seed0 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
+`# [00] intel14v1 tmux -t 1` && CUDA_VISIBLE_DEVICES=1 python augment.py --name baseline-darts-cifar100-seed1 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
+`# [00] intel14v2 tmux -t 0` && CUDA_VISIBLE_DEVICES=0 python augment.py --name baseline-darts-cifar100-seed2 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
+`# [00] intel14v2 tmux -t 1` && CUDA_VISIBLE_DEVICES=1 python augment.py --name baseline-darts-cifar100-seed3 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
+`# [00] c9 tmux -t 0`       && CUDA_VISIBLE_DEVICES=0 python augment.py --name baseline-darts-cifar100-seed4 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
+`# [00] c9 tmux -t 1`       && CUDA_VISIBLE_DEVICES=1 python augment.py --name baseline-darts-cifar100-seed5 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
+
 ```
 
