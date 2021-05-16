@@ -84,8 +84,8 @@ Run 20 experiments per each config:
 `# [00] intel14v1 tmux -t 1` && CUDA_VISIBLE_DEVICES=1 python augment.py --name baseline-darts-cifar100-seed1 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
 `# [00] intel14v2 tmux -t 0` && CUDA_VISIBLE_DEVICES=0 python augment.py --name baseline-darts-cifar100-seed2 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
 `# [00] intel14v2 tmux -t 1` && CUDA_VISIBLE_DEVICES=1 python augment.py --name baseline-darts-cifar100-seed3 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
-`# [00] c9 tmux -t 0`       && CUDA_VISIBLE_DEVICES=0 python augment.py --name baseline-darts-cifar100-seed4 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
-`# [00] c9 tmux -t 1`       && CUDA_VISIBLE_DEVICES=1 python augment.py --name baseline-darts-cifar100-seed5 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
+`# [00] c9 tmux -t 0`        && CUDA_VISIBLE_DEVICES=0 python augment.py --name baseline-darts-cifar100-seed4 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
+`# [00] c9 tmux -t 1`        && CUDA_VISIBLE_DEVICES=1 python augment.py --name baseline-darts-cifar100-seed5 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
 
 ```
 
