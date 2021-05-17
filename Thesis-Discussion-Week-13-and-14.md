@@ -1,9 +1,13 @@
 # Run many experiments to make sure the results are consistent
 
-Run 20 experiments per each config:
+**Run 20 experiments per each config:**
 * Run only DARTS + full train
 * Run only EPE-NAS + full train
 * Run DARTS + EPE-NAS + full train
+
+**Other experiments:**
+* Run a single experiment where the alpha weights are fixed during the search phase
+* Run a single experiment where we take the worst-2 connections per node-pair instead of top-2
 
 ### DARTS search (20 epochs instead of 50):
 ```shell
