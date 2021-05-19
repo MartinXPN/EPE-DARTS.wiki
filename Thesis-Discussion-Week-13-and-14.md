@@ -98,3 +98,10 @@
 76.37 `# [23] c9 tmux -t 1`        && CUDA_VISIBLE_DEVICES=1 python augment.py --name baseline-darts-cifar100-seed23 --dataset cifar100 --genotype "Genotype(normal=[[('sep_conv_3x3', 0), ('sep_conv_3x3', 1)], [('sep_conv_3x3', 1), ('sep_conv_3x3', 2)], [('sep_conv_3x3', 1), ('max_pool_3x3', 3)], [('skip_connect', 0), ('dil_conv_3x3', 2)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 0), ('max_pool_3x3', 1)], [('dil_conv_3x3', 0), ('sep_conv_5x5', 2)], [('sep_conv_5x5', 2), ('avg_pool_3x3', 1)], [('max_pool_3x3', 1), ('avg_pool_3x3', 0)]], reduce_concat=range(2, 6))" --batch_size 64 --lr 0.15 --epochs 100 --workers 4
 ```
 
+
+### Only EPE Architect
+```shell
+`# [0] intel14v1 tmux -t 1`  && CUDA_VISIBLE_DEVICES=1 python epe_architect.py --darts_model_path None --hparams_file experiments/2021-05-15T18\:31\:39_baseline-darts-cifar100-seed0/logs/baseline-darts-cifar100-seed0/version_0/hparams.yaml --dataset CIFAR100 --batch_size 8 --nb_batches 50
+`# [2] intel14v2 tmux -t 0`  && CUDA_VISIBLE_DEVICES=0 python epe_architect.py --darts_model_path None --hparams_file experiments/2021-05-15T18\:38\:23_baseline-darts-cifar100-seed2/logs/baseline-darts-cifar100-seed2/version_0/hparams.yaml --dataset CIFAR100 --batch_size 8 --nb_batches 50
+`# [3] intel14v2 tmux -t 1`  && CUDA_VISIBLE_DEVICES=1 python epe_architect.py --darts_model_path None --hparams_file experiments/2021-05-15T18\:40\:24_baseline-darts-cifar100-seed3/logs/baseline-darts-cifar100-seed3/version_0/hparams.yaml --dataset CIFAR100 --batch_size 8 --nb_batches 50
+```
