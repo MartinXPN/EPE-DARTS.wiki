@@ -104,6 +104,7 @@
 `# [4] c9 tmux -t 0`         && CUDA_VISIBLE_DEVICES=0 python epe_architect.py --darts_model_path None --hparams_file experiments/2021-05-15T21\:42\:24_baseline-darts-cifar100-seed4/logs/history/version_0/hparams.yaml --dataset CIFAR100 --batch_size 8 --nb_batches 50
 `# [5] c9 tmux -t 1`         && CUDA_VISIBLE_DEVICES=1 python epe_architect.py --darts_model_path None --hparams_file experiments/2021-05-15T21\:44\:09_baseline-darts-cifar100-seed5/logs/history/version_0/hparams.yaml --dataset CIFAR100 --batch_size 8 --nb_batches 50
 
+`# [9] intel14v2 tmux -t 1`  && CUDA_VISIBLE_DEVICES=1 python epe_architect.py --darts_model_path None --hparams_file experiments/2021-05-16T17\:35\:43_baseline-darts-cifar100-seed9/logs/history/version_0/hparams.yaml --dataset CIFAR100 --batch_size 8 --nb_batches 50
 `# [11] c9 tmux -t 1`        && CUDA_VISIBLE_DEVICES=1 python epe_architect.py --darts_model_path None --hparams_file experiments/2021-05-16T09\:43\:17_baseline-darts-cifar100-seed11/logs/history/version_0/hparams.yaml --dataset CIFAR100 --batch_size 8 --nb_batches 50
 ```
 
