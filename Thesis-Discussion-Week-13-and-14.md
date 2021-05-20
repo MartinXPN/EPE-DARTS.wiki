@@ -95,7 +95,7 @@
 ```
 
 
-### Only EPE Architect
+### Only EPE Architect (`--dataset CIFAR100 --batch_size 8 --nb_batches 50`)
 ```shell
 `# [0] intel14v1 tmux -t 1`  && CUDA_VISIBLE_DEVICES=1 python epe_architect.py --darts_model_path None --hparams_file experiments/2021-05-15T18\:31\:39_baseline-darts-cifar100-seed0/logs/baseline-darts-cifar100-seed0/version_0/hparams.yaml --dataset CIFAR100 --batch_size 8 --nb_batches 50
 `# [1] intel14v1 tmux -t 0`  && CUDA_VISIBLE_DEVICES=0 python epe_architect.py --darts_model_path None --hparams_file experiments/2021-05-15T18\:34\:43_baseline-darts-cifar100-seed1/logs/history/version_0/hparams.yaml --dataset CIFAR100 --batch_size 8 --nb_batches 50
@@ -103,4 +103,11 @@
 `# [3] intel14v2 tmux -t 1`  && CUDA_VISIBLE_DEVICES=1 python epe_architect.py --darts_model_path None --hparams_file experiments/2021-05-15T18\:40\:24_baseline-darts-cifar100-seed3/logs/baseline-darts-cifar100-seed3/version_0/hparams.yaml --dataset CIFAR100 --batch_size 8 --nb_batches 50
 `# [4] c9 tmux -t 0`         && CUDA_VISIBLE_DEVICES=0 python epe_architect.py --darts_model_path None --hparams_file experiments/2021-05-15T21\:42\:24_baseline-darts-cifar100-seed4/logs/history/version_0/hparams.yaml --dataset CIFAR100 --batch_size 8 --nb_batches 50
 `# [5] c9 tmux -t 1`         && CUDA_VISIBLE_DEVICES=1 python epe_architect.py --darts_model_path None --hparams_file experiments/2021-05-15T21\:44\:09_baseline-darts-cifar100-seed5/logs/history/version_0/hparams.yaml --dataset CIFAR100 --batch_size 8 --nb_batches 50
+
+`# [11] c9 tmux -t 1`        && CUDA_VISIBLE_DEVICES=1 python epe_architect.py --darts_model_path None --hparams_file experiments/2021-05-16T09\:43\:17_baseline-darts-cifar100-seed11/logs/history/version_0/hparams.yaml --dataset CIFAR100 --batch_size 8 --nb_batches 50
+```
+
+### Found Architectures
+```python
+[5] 4.283        Genotype(normal=[[('sep_conv_3x3', 0), ('dil_conv_3x3', 1)], [('dil_conv_3x3', 0)], [('skip_connect', 1)], [('max_pool_3x3', 2)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 0), ('sep_conv_3x3', 1)], [('dil_conv_5x5', 0), ('sep_conv_5x5', 1), ('dil_conv_5x5', 2)], [('max_pool_3x3', 0), ('max_pool_3x3', 1), ('max_pool_3x3', 2), ('sep_conv_5x5', 3)], [('dil_conv_3x3', 4)]], reduce_concat=range(2, 6))
 ```
