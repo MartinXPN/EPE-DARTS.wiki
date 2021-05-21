@@ -111,6 +111,13 @@
 `# [9] intel14v2 tmux -t 1`  && CUDA_VISIBLE_DEVICES=1 python epe_architect.py --darts_model_path None --hparams_file experiments/2021-05-16T17\:35\:43_baseline-darts-cifar100-seed9/logs/history/version_0/hparams.yaml --dataset CIFAR100 --batch_size 8 --nb_batches 50
 `# [10] c9 tmux -t 0`        && CUDA_VISIBLE_DEVICES=0 python epe_architect.py --darts_model_path None --hparams_file experiments/ --dataset CIFAR100 --batch_size 8 --nb_batches 50 --seed 10
 `# [11] c9 tmux -t 1`        && CUDA_VISIBLE_DEVICES=1 python epe_architect.py --darts_model_path None --hparams_file experiments/2021-05-16T09\:43\:17_baseline-darts-cifar100-seed11/logs/history/version_0/hparams.yaml --dataset CIFAR100 --batch_size 8 --nb_batches 50
+
+`# [12] intel14v1 tmux -t 0`  && CUDA_VISIBLE_DEVICES=0 python epe_architect.py --darts_model_path None --hparams_file experiments/ --dataset CIFAR100 --batch_size 8 --nb_batches 50 --seed 12
+`# [13] intel14v1 tmux -t 1`  && CUDA_VISIBLE_DEVICES=1 python epe_architect.py --darts_model_path None --hparams_file experiments/ --dataset CIFAR100 --batch_size 8 --nb_batches 50 --seed 13
+`# [14] intel14v2 tmux -t 0`  && CUDA_VISIBLE_DEVICES=0 python epe_architect.py --darts_model_path None --hparams_file experiments --dataset CIFAR100 --batch_size 8 --nb_batches 50 --seed 14
+`# [15] intel14v2 tmux -t 1`  && CUDA_VISIBLE_DEVICES=1 python epe_architect.py --darts_model_path None --hparams_file experiments --dataset CIFAR100 --batch_size 8 --nb_batches 50 --seed 15
+`# [16] c9 tmux -t 0`        && CUDA_VISIBLE_DEVICES=0 python epe_architect.py --darts_model_path None --hparams_file experiments/2021-05-16T20\:40\:10_baseline-darts-cifar100-seed16/logs/history/version_0/hparams.yaml --dataset CIFAR100 --batch_size 8 --nb_batches 50 --seed 16
+`# [17] c9 tmux -t 1`        && CUDA_VISIBLE_DEVICES=1 python epe_architect.py --darts_model_path None --hparams_file experiments/2021-05-16T20\:40\:41_baseline-darts-cifar100-seed17/logs/history/version_0/hparams.yaml --dataset CIFAR100 --batch_size 8 --nb_batches 50 --seed 17
 ```
 
 ### Found Architectures
@@ -122,5 +129,6 @@
 [4] 4.278        Genotype(normal=[[('sep_conv_3x3', 0), ('dil_conv_3x3', 1)], [('dil_conv_3x3', 0)], [('skip_connect', 1)], [('max_pool_3x3', 2)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 0), ('sep_conv_3x3', 1)], [('dil_conv_5x5', 0), ('sep_conv_5x5', 1), ('dil_conv_5x5', 2)], [('max_pool_3x3', 0), ('max_pool_3x3', 1), ('max_pool_3x3', 2), ('sep_conv_5x5', 3)], [('dil_conv_3x3', 4)]], reduce_concat=range(2, 6))
 [5] 4.283        Genotype(normal=[[('sep_conv_3x3', 0), ('dil_conv_3x3', 1)], [('dil_conv_3x3', 0)], [('skip_connect', 1)], [('max_pool_3x3', 2)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 0), ('sep_conv_3x3', 1)], [('dil_conv_5x5', 0), ('sep_conv_5x5', 1), ('dil_conv_5x5', 2)], [('max_pool_3x3', 0), ('max_pool_3x3', 1), ('max_pool_3x3', 2), ('sep_conv_5x5', 3)], [('dil_conv_3x3', 4)]], reduce_concat=range(2, 6))
 
+[10] 4.278       Genotype(normal=[[('sep_conv_3x3', 0), ('dil_conv_3x3', 1)], [('dil_conv_3x3', 0)], [('skip_connect', 1)], [('max_pool_3x3', 2)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 0), ('sep_conv_3x3', 1)], [('dil_conv_5x5', 0), ('sep_conv_5x5', 1), ('dil_conv_5x5', 2)], [('max_pool_3x3', 0), ('max_pool_3x3', 1), ('max_pool_3x3', 2), ('sep_conv_5x5', 3)], [('dil_conv_3x3', 4)]], reduce_concat=range(2, 6))
 [11] 4.283       Genotype(normal=[[('sep_conv_3x3', 0), ('dil_conv_3x3', 1)], [('dil_conv_3x3', 0)], [('skip_connect', 1)], [('max_pool_3x3', 2)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 0), ('sep_conv_3x3', 1)], [('dil_conv_5x5', 0), ('sep_conv_5x5', 1), ('dil_conv_5x5', 2)], [('max_pool_3x3', 0), ('max_pool_3x3', 1), ('max_pool_3x3', 2), ('sep_conv_5x5', 3)], [('dil_conv_3x3', 4)]], reduce_concat=range(2, 6))
 ```
