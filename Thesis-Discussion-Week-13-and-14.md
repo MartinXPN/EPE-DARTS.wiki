@@ -169,7 +169,7 @@
 
 
 
-## EPE Architect on top of DARTS search (--dataset CIFAR100 --batch_size 8 --nb_batches 50)
+## EPE Architect on top of DARTS search (`--dataset CIFAR100 --batch_size 8 --nb_batches 50`)
 ```shell
 `# [0] c9 tmux -t 1`         && CUDA_VISIBLE_DEVICES=1 python epe_architect.py --darts_model_path TODO --hparams_file TODO --dataset CIFAR100 --batch_size 8 --nb_batches 50 --seed 0
 `# [1] c9 tmux -t 0`         && CUDA_VISIBLE_DEVICES=0 python epe_architect.py --darts_model_path TODO --hparams_file TODO --dataset CIFAR100 --batch_size 8 --nb_batches 50 --seed 1
