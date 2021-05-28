@@ -9,7 +9,7 @@
 * Run a single experiment where the alpha weights are fixed during the search phase
 * Run a single experiment where we take the worst-2 connections per node-pair instead of top-2
 
-### DARTS search (20 epochs instead of 50):
+## DARTS search (20 epochs instead of 50):
 ```shell
 `# On c9 tmux -t 0`        && CUDA_VISIBLE_DEVICES=0 python search.py --name baseline-darts-search-cifar100-seed0 --dataset cifar100 --search_space darts --sparsity 1 --batch_size 42 --workers 4 --seed 0 --epochs 20 --alpha_lr 0.0008
 `# On c9 tmux -t 1`        && CUDA_VISIBLE_DEVICES=1 python search.py --name baseline-darts-search-cifar100-seed1 --dataset cifar100 --search_space darts --sparsity 1 --batch_size 42 --workers 4 --seed 1 --epochs 20 --alpha_lr 0.0008
@@ -95,7 +95,7 @@
 ```
 
 
-### Only EPE Architect (`--dataset CIFAR100 --batch_size 8 --nb_batches 50`)
+## Only EPE Architect (`--dataset CIFAR100 --batch_size 8 --nb_batches 50`)
 ```shell
 `# [0] intel14v1 tmux -t 1`  && CUDA_VISIBLE_DEVICES=1 python epe_architect.py --darts_model_path None --hparams_file experiments/2021-05-15T18\:31\:39_baseline-darts-cifar100-seed0/logs/baseline-darts-cifar100-seed0/version_0/hparams.yaml --dataset CIFAR100 --batch_size 8 --nb_batches 50
 `# [1] intel14v1 tmux -t 0`  && CUDA_VISIBLE_DEVICES=0 python epe_architect.py --darts_model_path None --hparams_file experiments/2021-05-15T18\:34\:43_baseline-darts-cifar100-seed1/logs/history/version_0/hparams.yaml --dataset CIFAR100 --batch_size 8 --nb_batches 50
@@ -169,7 +169,7 @@
 
 
 
-### EPE Architect on top of DARTS search (--dataset CIFAR100 --batch_size 8 --nb_batches 50)
+## EPE Architect on top of DARTS search (--dataset CIFAR100 --batch_size 8 --nb_batches 50)
 ```shell
 `# [0] c9 tmux -t 1`         && CUDA_VISIBLE_DEVICES=1 python epe_architect.py --darts_model_path TODO --hparams_file TODO --dataset CIFAR100 --batch_size 8 --nb_batches 50 --seed 0
 `# [1] c9 tmux -t 0`         && CUDA_VISIBLE_DEVICES=0 python epe_architect.py --darts_model_path TODO --hparams_file TODO --dataset CIFAR100 --batch_size 8 --nb_batches 50 --seed 1
