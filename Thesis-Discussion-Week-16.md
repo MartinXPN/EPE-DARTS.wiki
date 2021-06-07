@@ -9,12 +9,12 @@
 
 ### Found Architectures
 ```python
-[2] 
-[3] 
+[2] Genotype(normal=[[('sep_conv_3x3', 1), ('max_pool_3x3', 0)], [('max_pool_3x3', 2), ('skip_connect', 0)], [('dil_conv_5x5', 3), ('avg_pool_3x3', 2)], [('skip_connect', 3), ('sep_conv_3x3', 0)]], normal_concat=range(2, 6), reduce=[[('sep_conv_3x3', 1), ('max_pool_3x3', 0)], [('max_pool_3x3', 2), ('sep_conv_3x3', 0)], [('sep_conv_5x5', 1), ('dil_conv_3x3', 0)], [('sep_conv_5x5', 3), ('dil_conv_3x3', 1)]], reduce_concat=range(2, 6))
+[3] Genotype(normal=[[('dil_conv_3x3', 0), ('sep_conv_3x3', 1)], [('max_pool_3x3', 2), ('sep_conv_3x3', 0)], [('avg_pool_3x3', 3), ('max_pool_3x3', 2)], [('max_pool_3x3', 2), ('sep_conv_3x3', 0)]], normal_concat=range(2, 6), reduce=[[('dil_conv_3x3', 1), ('skip_connect', 0)], [('dil_conv_5x5', 2), ('sep_conv_5x5', 0)], [('sep_conv_5x5', 1), ('dil_conv_3x3', 0)], [('skip_connect', 2), ('dil_conv_5x5', 0)]], reduce_concat=range(2, 6))
 ```
 
 ### Full training (100 epochs)
 ```shell
-`# [2] intel14v1 tmux -t 0`  && CUDA_VISIBLE_DEVICES=0 python augment.py --name epe-darts-cifar100-seed2 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4 --seed 2 --project "augment-systematically-epe-darts-small"
-`# [3] intel14v1 tmux -t 1`  && CUDA_VISIBLE_DEVICES=1 python augment.py --name epe-darts-cifar100-seed3 --dataset cifar100 --genotype "" --batch_size 64 --lr 0.15 --epochs 100 --workers 4 --seed 3 --project "augment-systematically-epe-darts-small"
+`# [2] intel14v1 tmux -t 0`  && CUDA_VISIBLE_DEVICES=0 python augment.py --name epe-darts-cifar100-seed2 --dataset cifar100 --genotype "Genotype(normal=[[('sep_conv_3x3', 1), ('max_pool_3x3', 0)], [('max_pool_3x3', 2), ('skip_connect', 0)], [('dil_conv_5x5', 3), ('avg_pool_3x3', 2)], [('skip_connect', 3), ('sep_conv_3x3', 0)]], normal_concat=range(2, 6), reduce=[[('sep_conv_3x3', 1), ('max_pool_3x3', 0)], [('max_pool_3x3', 2), ('sep_conv_3x3', 0)], [('sep_conv_5x5', 1), ('dil_conv_3x3', 0)], [('sep_conv_5x5', 3), ('dil_conv_3x3', 1)]], reduce_concat=range(2, 6))" --batch_size 64 --lr 0.15 --epochs 100 --workers 4 --seed 2 --project "augment-systematically-epe-darts-small"
+`# [3] intel14v1 tmux -t 1`  && CUDA_VISIBLE_DEVICES=1 python augment.py --name epe-darts-cifar100-seed3 --dataset cifar100 --genotype "Genotype(normal=[[('dil_conv_3x3', 0), ('sep_conv_3x3', 1)], [('max_pool_3x3', 2), ('sep_conv_3x3', 0)], [('avg_pool_3x3', 3), ('max_pool_3x3', 2)], [('max_pool_3x3', 2), ('sep_conv_3x3', 0)]], normal_concat=range(2, 6), reduce=[[('dil_conv_3x3', 1), ('skip_connect', 0)], [('dil_conv_5x5', 2), ('sep_conv_5x5', 0)], [('sep_conv_5x5', 1), ('dil_conv_3x3', 0)], [('skip_connect', 2), ('dil_conv_5x5', 0)]], reduce_concat=range(2, 6))" --batch_size 64 --lr 0.15 --epochs 100 --workers 4 --seed 3 --project "augment-systematically-epe-darts-small"
 ```
