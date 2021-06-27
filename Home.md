@@ -13,3 +13,6 @@ Discussions and Experiment summaries will appear in corresponding sections.
 * [DARTS-: ROBUSTLY STEPPING OUT OF PERFORMANCE COLLAPSE WITHOUT INDICATORS](https://openreview.net/pdf?id=KLH36ELmwIB)
 * [DARTS+: Improved Differentiable Architecture Search with Early Stopping](https://arxiv.org/pdf/1909.06035v2.pdf)
 * [Fair DARTS: Eliminating Unfair Advantages in Differentiable Architecture Search](https://arxiv.org/abs/1911.12126)
+* [Prune and Replace NAS](https://arxiv.org/abs/1906.07528)
+* [ASAP: Architecture Search, Anneal and Prune](http://proceedings.mlr.press/v108/noy20a/noy20a.pdf)
+* [Stabilizing DARTS with Amended Gradient Estimation on Architectural Parameters](https://arxiv.org/pdf/1910.11831.pdf)
