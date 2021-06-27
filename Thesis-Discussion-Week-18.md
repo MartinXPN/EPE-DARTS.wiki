@@ -1,0 +1,44 @@
+# DARTS Pruning
+The experiments done during the last week revealed very interesting findings regarding the effect of skip-connections, none-connections, and the DARTS search phase in general.
+
+The current implementation of pruning is done with masking (i.e. we set the weights of the operations that are masked to 0). It's not the most efficient way of implementing it but is very easy to test out. If we find the experiments useful, we can considerably optimize this approach.
+
+
+## Literature
+
+* [Fair DARTS: Eliminating Unfair Advantages in Differentiable Architecture Search](https://arxiv.org/abs/1911.12126)
+   * This paper outlines all the problems in DARTS and the following approaches (like DARTS+, etc).
+   * It points out the problem with softmax which leads to exclusive competition among operations (which I think is logical actually, because we want to select the "best" operation per node pair in the end)
+   * They propose to use a sigmoid activation instead of a softmax and design a special loss function that guides the weights of the operations to be either 0 or 1.
+   * They achieve SOTA on CIFAR and ImageNet.
+
+* [Prune and Replace NAS](https://arxiv.org/abs/1906.07528)
+* [ASAP: Architecture Search, Anneal and Prune](http://proceedings.mlr.press/v108/noy20a/noy20a.pdf)
+* [Stabilizing DARTS with Amended Gradient Estimation on Architectural Parameters](https://arxiv.org/pdf/1910.11831.pdf)
+
+
+## Experiments
+* Pruning on the DARTS search space (8 cells): https://wandb.ai/martin97/pruning/runs/1d4r2iuy
+   * We run the DARTS search phase for 95 epochs and remove one connection with the lowest weight from each cell on each iteration.
+   * From the charts in "wandb", we can see that all the connections converge to being "none" i.e. zero-connect.
+   * That can be partially attributed to zero-connect weights not being changed much during training while others decrease in value and after the softmax "none" connections get bigger and bigger.
+   * More analysis needs to be done to understand the effect of "none" connections and why they dominate (even in the vanilla DARTS without pruning)
+
+* Pruning on NAS-Bench-201 space (17 cells): https://wandb.ai/martin97/pruning/runs/3ffva05x
+   * We run the DARTS search phase for 50 epochs and remove one connection with the lowest weight from each cell on each iteration.
+   * From the charts in "wandb", we can see that we solve the problem of exploding skip-connections in deep DARTS networks. Yet, there are still many "none" connections
+   * The effect of pruning on skip-connections in deep DARTS networks is very promising and can lead to interesting results. We need to analyze what exactly causes the "none" connections and decide on the best way of selecting the final architecture.
+
+* Pruning on DARTS space (8 cells) without "none" connections: https://wandb.ai/martin97/pruning/runs/1cg7cud7
+   * We run the DARTS search phase for 84 epochs and remove one connection with the lowest weight from each cell on each iteration.
+   * Without the "none" connections, the final structure of cells has a pretty diverse number of operations.
+   * Fair DARTS actually omits "none" connections in their analysis. Yet, I think that's not completely fair with respect to DARTS and other methods, as the actual search space has the "none" connection in the list of operations itself.
+
+* Pruning on NAS-Bench-201 space (17 cells) without "none" connections: https://wandb.ai/martin97/pruning/runs/c46cqz2r
+   * We run the DARTS search phase for 42 epochs and remove one connection with the lowest weight from each cell on each iteration.
+   * The results are similar to those obtained in DARTS search-space pruning without "none" connections. Both of the architectures don't have the issue of too many skip-connections.
+
+* Pruning on DARTS space (8 cells) with sigmoid activation: https://wandb.ai/martin97/pruning/runs/sg0nfgey
+   * We run the DARTS search phase for 98 epochs and remove one connection with the lowest weight from each cell on each iteration.
+   * There are very interesting insights regarding the "none" connection, which actually does not change much during the training. This can lead to pretty deep insights which can help in future experiments.
+   * The pruning procedure when combined with sigmoid leads to a very interesting pattern of weights being removed from the cell. Please have a look at the graphs - especially the ones showing the alphas being changed.
