@@ -13,6 +13,9 @@ The current implementation of pruning is done with masking (i.e. we set the weig
    * They achieve SOTA on CIFAR and ImageNet.
 
 * [Prune and Replace NAS](https://arxiv.org/abs/1906.07528)
+   * Prune bad candidates and replace them with new ones
+   * Grace epochs are used (where the architecture weights are frozen) to enable difficult operations to learn.
+
 * [ASAP: Architecture Search, Anneal and Prune](http://proceedings.mlr.press/v108/noy20a/noy20a.pdf)
 * [Stabilizing DARTS with Amended Gradient Estimation on Architectural Parameters](https://arxiv.org/pdf/1910.11831.pdf)
 
