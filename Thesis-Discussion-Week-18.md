@@ -21,6 +21,10 @@ The current implementation of pruning is done with masking (i.e. we set the weig
       * Inserting new layers with nonlinearities
       * Decreasing the kernel by only keeping the central part
       * Increasing/Decreasing the dilation size
+   * They artificially keep at least one convolution per edge so that the morphing stage can perform operations.
+   * They use 100 epochs in total to get the final network.
+   * In Fig. 2 they provide all the details of the network while training.
+
 
 * [ASAP: Architecture Search, Anneal and Prune](http://proceedings.mlr.press/v108/noy20a/noy20a.pdf)
    * Related work for DARTS with pruning - XNAS (Nayman et al., 2019) suggested a ’Wipeout’ mechanism for dynamic pruning of network connections with relatively poor performance, leading to faster and improved convergence.
@@ -33,8 +37,8 @@ The current implementation of pruning is done with masking (i.e. we set the weig
    * They propose a theorem that shows that with proper annealing and thresholding, the algorithm has a high likelihood to prune only sub-optimal operations
    * Formulas for scheduling the pruning threshold and the softmax temperature:
 <p float="left">
-  <img src="https://i.imgur.com/ZJnkPfM.png" width="500" />
-  <img src="https://i.imgur.com/Td3HZ2S.png" width="500" /> 
+  <img src="https://i.imgur.com/ZJnkPfM.png" width="300" />
+  <img src="https://i.imgur.com/Td3HZ2S.png" width="300" /> 
 </p>
 
 * [Stabilizing DARTS with Amended Gradient Estimation on Architectural Parameters](https://arxiv.org/pdf/1910.11831.pdf)
