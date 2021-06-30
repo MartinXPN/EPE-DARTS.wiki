@@ -15,8 +15,28 @@ The current implementation of pruning is done with masking (i.e. we set the weig
 * [Prune and Replace NAS](https://arxiv.org/abs/1906.07528)
    * Prune bad candidates and replace them with new ones
    * Grace epochs are used (where the architecture weights are frozen) to enable difficult operations to learn.
+   * They introduce morphisms for operations:
+      * Expanding the kernel size by initially padding it with 0
+      * Increase channel count - by initially setting the weights to 0
+      * Inserting new layers with nonlinearities
+      * Decreasing the kernel by only keeping the central part
+      * Increasing/Decreasing the dilation size
 
 * [ASAP: Architecture Search, Anneal and Prune](http://proceedings.mlr.press/v108/noy20a/noy20a.pdf)
+   * Related work for DARTS with pruning - XNAS (Nayman et al., 2019) suggested a ’Wipeout’ mechanism for dynamic pruning of network connections with relatively poor performance, leading to faster and improved convergence.
+   * They propose a combination of annealing schedule and pruning policy, which guarantees that the pruning will not affect the quality of the final cell.
+   * They use softmax with temperature for alpha connections and design an annealing scheduler for the temperature.
+   * They update ONLY the network weights (Ws) for several "grace" epochs.
+   * After the "grace" epochs, the alpha connections are updated as well and the softmax temperature changes according to the scheduler.
+   * A connection is pruned if it's below a threshold (which changes with time).
+   * The search stops when all the node pairs have a single connection operation left.
+   * They propose a theorem that shows that with proper annealing and thresholding, the algorithm has a high likelihood to prune only sub-optimal operations
+   * Formulas for scheduling the pruning threshold and the softmax temperature:
+<p float="left">
+  <img src="https://i.imgur.com/ZJnkPfM.png" width="500" />
+  <img src="https://i.imgur.com/Td3HZ2S.png" width="500" /> 
+</p>
+
 * [Stabilizing DARTS with Amended Gradient Estimation on Architectural Parameters](https://arxiv.org/pdf/1910.11831.pdf)
    * The authors point out several flows in DARTS. The first one being the wrong estimation of the bi-level optimization gradients, and the second one being the big gap between the hyperparameters of search and the full-training phase.
    * They propose a new formula for estimating the second-order gradient (without omitting the inverse of the Hessian matrix).
