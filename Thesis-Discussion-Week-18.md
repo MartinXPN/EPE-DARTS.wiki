@@ -18,6 +18,11 @@ The current implementation of pruning is done with masking (i.e. we set the weig
 
 * [ASAP: Architecture Search, Anneal and Prune](http://proceedings.mlr.press/v108/noy20a/noy20a.pdf)
 * [Stabilizing DARTS with Amended Gradient Estimation on Architectural Parameters](https://arxiv.org/pdf/1910.11831.pdf)
+   * The authors point out several flows in DARTS. The first one being the wrong estimation of the bi-level optimization gradients, and the second one being the big gap between the hyperparameters of search and the full-training phase.
+   * They propose a new formula for estimating the second-order gradient (without omitting the inverse of the Hessian matrix).
+   * With this new way of estimating the gradients for alphas, the network reaches stability and does not converge to having "none" connections dominating all over the network.
+   * They also do ablation studies to demonstrate the effectiveness of keeping the hyperparameters (like network depth, dropout, etc) the same as in the full-training phase.
+   * They show that all the approaches including DARTS, PC-DARTS, P-DARTS, etc converge to having all skip-connections and "none" operations dominating the final architecture. This coincides with the statements in DARTS- and DARTS+ that vanilla DARTS converges to degenerate architectures without early stopping.
 
 
 ## Experiments
