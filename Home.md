@@ -2,6 +2,11 @@ Welcome to the EPE-DARTS wiki!
 
 Discussions and Experiment summaries will appear in corresponding sections.
 
+# Collections:
+* [Awesome AutoDL](https://github.com/D-X-Y/Awesome-AutoDL)
+* [Papers of NAS](https://github.com/A-suozhang/Papers-of-NAS)
+
+
 # Literature:
 * [DARTS: Differentiable Architecture Search](https://arxiv.org/abs/1806.09055)
 * [PC-DARTS: Partial Channel Connections for Memory-Efficient Architecture Search](https://arxiv.org/abs/1907.05737)
