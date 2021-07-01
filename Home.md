@@ -4,7 +4,7 @@ Discussions and Experiment summaries will appear in corresponding sections.
 
 # Collections:
 * [Awesome AutoDL](https://github.com/D-X-Y/Awesome-AutoDL)
-* [Papers of NAS](https://github.com/A-suozhang/Papers-of-NAS)
+* [Papers of NAS](https://github.com/A-suozhang/Papers-of-NAS#darts-improvement)
 
 
 # Literature:
