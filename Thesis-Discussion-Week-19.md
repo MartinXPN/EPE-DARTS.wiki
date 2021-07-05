@@ -18,4 +18,4 @@ In all of these experiments, the logging of alpha values is improved and we also
 ## Discussion
 * Maybe one-level optimization is actually better than bi-level one and is more stable. There are several papers claiming it (https://arxiv.org/pdf/2012.11337.pdf, https://www.cmu.edu/epp/patents/events/aaai21/aaaicontent/papers/geometry-aware-gradient-algorithms-for-neural-architecture-search.pdf)
 * We can try to explicitly penalize the none-connections in the loss function
-* Gold DARTS (https://arxiv.org/pdf/2007.03331.pdf) can be used to generate initial architectures which can be evaluated with successive halving (hyperband or hyperjump). 
+* [GOLD-NAS: Gradual, One-Level, Differentiable](https://arxiv.org/pdf/2007.03331.pdf) can be used to generate initial architectures which can be evaluated with successive halving (hyperband or hyperjump). 
