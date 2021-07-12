@@ -31,3 +31,10 @@
 * Penalize none=0.01 sigmoid: https://wandb.ai/martin97/pruning/runs/9ofjh9t2
 * Penalize none=0.001 softmax: https://wandb.ai/martin97/pruning/runs/qu8wspdq
 * Penalize none=0.001 sigmoid: https://wandb.ai/martin97/pruning/runs/36jwp4ga
+
+
+
+## Experiments to try
+- [ ] Set penalty to SUM[ none - mean(others) ]
+- [ ] Set penalty to different values including being too big
+- [ ] Implement single level optimization
