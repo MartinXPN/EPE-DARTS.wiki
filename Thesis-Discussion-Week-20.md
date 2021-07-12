@@ -19,7 +19,7 @@
    * Experiments are conducted on Nas-Bench-201
    * This is the first paper I'm seeing that shows the accurate graph of alpha connections for different nodes!
    * Decrease the learning rate if there are too many "none" operations
-   * The search procedure follows [PDARTS](https://openaccess.thecvf.com/content_ECCV_2018/papers/Chenxi_Liu_Progressive_Neural_Architecture_ECCV_2018_paper.pdf)
+   * The search procedure follows [PDARTS] (https://openaccess.thecvf.com/content_ECCV_2018/papers/Chenxi_Liu_Progressive_Neural_Architecture_ECCV_2018_paper.pdf) (seems like the citation is wrong???)
    * Table2 seems to show that softmax actually performs on the same level as sigmoid but is more sensitive to the learning rate
 
 
