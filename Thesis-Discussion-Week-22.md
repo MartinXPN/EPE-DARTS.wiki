@@ -23,3 +23,7 @@
 | [5]         | https://wandb.ai/martin97/pruning/runs/1pb74y23        | https://wandb.ai/martin97/augment-epe-darts/runs/372pmj2v        |
 
 
+
+## TODO
+* Try pruning with Entmax - prune everything with weight 0
+* Add parameter (pruning strategy) - prune worst, prune 0s
