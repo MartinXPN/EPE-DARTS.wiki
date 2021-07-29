@@ -12,3 +12,14 @@
 `# [5] c9 tmux -t 1`  && CUDA_VISIBLE_DEVICES=1 python augment.py --name single_level_prune_sigmoid --dataset cifar100 --genotype "Genotype(normal=[[('max_pool_3x3', 0), ('max_pool_3x3', 1)], [('avg_pool_3x3', 2), ('sep_conv_5x5', 0)], [('skip_connect', 3), ('sep_conv_5x5', 0)], [('sep_conv_5x5', 1), ('skip_connect', 4)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 1), ('sep_conv_5x5', 0)], [('max_pool_3x3', 2), ('sep_conv_5x5', 1)], [('sep_conv_5x5', 1), ('max_pool_3x3', 3)], [('max_pool_3x3', 3), ('sep_conv_5x5', 0)]], reduce_concat=range(2, 6))" --batch_size 64 --workers 4
 
 ```
+
+| Experiment  | Search      | Full train  |
+| ----------- | ----------- | ----------- |
+| [0]         | https://wandb.ai/martin97/pruning/runs/2cz2c2i9       | https://wandb.ai/martin97/augment-epe-darts/runs/20uz6jwq       |
+| [1]         | https://wandb.ai/martin97/pruning/runs/1wbummcp        | https://wandb.ai/martin97/augment-epe-darts/runs/1qcg56dn        |
+| [2]         | https://wandb.ai/martin97/pruning/runs/24jmvk5m        | https://wandb.ai/martin97/augment-epe-darts/runs/3roxdsx0        |
+| [3]         | https://wandb.ai/martin97/pruning/runs/6l8xbj48        | https://wandb.ai/martin97/augment-epe-darts/runs/2l7uevkc        |
+| [4]         | https://wandb.ai/martin97/pruning/runs/2d4grsnw        | https://wandb.ai/martin97/augment-epe-darts/runs/15obdqx0        |
+| [5]         | https://wandb.ai/martin97/pruning/runs/1pb74y23        | https://wandb.ai/martin97/augment-epe-darts/runs/372pmj2v        |
+
+
