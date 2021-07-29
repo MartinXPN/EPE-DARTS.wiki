@@ -15,7 +15,7 @@
 
 | Experiment  | Search      | Full train  |
 | ----------- | ----------- | ----------- |
-| [0]         | https://wandb.ai/martin97/pruning/runs/2cz2c2i9       | https://wandb.ai/martin97/augment-epe-darts/runs/20uz6jwq       |
+| [0]         | https://wandb.ai/martin97/pruning/runs/2cz2c2i9        | https://wandb.ai/martin97/augment-epe-darts/runs/20uz6jwq        |
 | [1]         | https://wandb.ai/martin97/pruning/runs/1wbummcp        | https://wandb.ai/martin97/augment-epe-darts/runs/1qcg56dn        |
 | [2]         | https://wandb.ai/martin97/pruning/runs/24jmvk5m        | https://wandb.ai/martin97/augment-epe-darts/runs/3roxdsx0        |
 | [3]         | https://wandb.ai/martin97/pruning/runs/6l8xbj48        | https://wandb.ai/martin97/augment-epe-darts/runs/2l7uevkc        |
@@ -27,3 +27,6 @@
 ## TODO
 * Try pruning with Entmax - prune everything with weight 0
 * Add parameter (pruning strategy) - prune worst, prune 0s
+* Get a baseline for BOHB
+* Initialize BOHB with DARTS
+
