@@ -27,6 +27,6 @@
 ## TODO
 * Try pruning with Entmax - prune everything with weight 0
 * Add parameter (pruning strategy) - prune worst, prune 0s
-* Get a baseline for BOHB
+* Get a baseline for BOHB - check how they encode the search space in the NAS-Bench-201 paper
 * Initialize BOHB with DARTS
 
