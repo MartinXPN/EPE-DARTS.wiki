@@ -1,4 +1,4 @@
-### BOHB with max epochs set to 600 results:
+### BOHB with max epochs set to 600 results: https://wandb.ai/martin97/augment-epe-darts/runs/14q8sdod
 
 ```python
 Genotype(normal=[[('dil_conv_3x3', 0)], [('sep_conv_5x5', 0), ('sep_conv_5x5', 1), ('dil_conv_3x3', 2)], [('dil_conv_3x3', 0), ('avg_pool_3x3', 1), ('sep_conv_5x5', 2), ('dil_conv_5x5', 3)], [('max_pool_3x3', 0), ('sep_conv_3x3', 1), ('sep_conv_3x3', 2), ('avg_pool_3x3', 3), ('dil_conv_3x3', 4)]],
@@ -6,3 +6,14 @@ Genotype(normal=[[('dil_conv_3x3', 0)], [('sep_conv_5x5', 0), ('sep_conv_5x5', 1
             reduce=[[('dil_conv_5x5', 0), ('sep_conv_3x3', 1)], [('sep_conv_3x3', 2)], [('skip_connect', 0), ('max_pool_3x3', 1), ('avg_pool_3x3', 2), ('sep_conv_3x3', 3)], [('dil_conv_5x5', 0), ('avg_pool_3x3', 1), ('sep_conv_3x3', 2), ('dil_conv_3x3', 3), ('sep_conv_3x3', 4)]],
             reduce_concat=range(2, 6))
 ```
+Validation top1 accuracy: 83.930
+
+
+### Running BOHB for maximum time in minutes set to 200: https://wandb.ai/martin97/hyperband
+```python
+Genotype(normal=[[('max_pool_3x3', 0), ('avg_pool_3x3', 1)], [('skip_connect', 0),('dil_conv_3x3', 1)], [('sep_conv_5x5', 1), ('skip_connect', 2), ('dil_conv_3x3', 3)], [('sep_conv_3x3', 0), ('dil_conv_5x5', 1), ('dil_conv_5x5', 2), ('max_pool_3x3', 4)]],
+            normal_concat=range(2, 6),
+            reduce=[[('sep_conv_3x3',0),('dil_conv_5x5',1)], [('dil_conv_5x5',0),('dil_conv_5x5',1)], [('dil_conv_5x5',1),('dil_conv_5x5',2)], [('skip_connect',1),('dil_conv_3x3',2),('sep_conv_5x5',3),('avg_pool_3x3',4)]],
+            reduce_concat=range(2, 6))
+```
+Validation top1 accuracy: TODO
