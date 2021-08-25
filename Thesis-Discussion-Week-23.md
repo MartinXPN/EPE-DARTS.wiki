@@ -50,3 +50,4 @@ Genotype(normal=[[('max_pool_3x3', 0), ('max_pool_3x3', 1)], [('max_pool_3x3', 0
 
 
 # BOHB on top of DARTS: https://wandb.ai/martin97/hyperdarts
+After the experiment converges, we need to take the top architecture and run full training on top of it.
