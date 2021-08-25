@@ -24,6 +24,7 @@ Genotype(normal=[[('max_pool_3x3', 0), ('avg_pool_3x3', 1)], [('skip_connect', 0
 
 ### Entmax with bad approximation
 Because of the approximation, the pruning didn't actually take place (all the values were always above 0)
+These experiments were still very interesting in terms of the graphs (please have a look at the progress of the connection types).
 ```python 
 # entmax4: https://wandb.ai/martin97/pruning/runs/u1pt1u2i
 Genotype(normal=[[('sep_conv_5x5', 0), ('max_pool_3x3', 1)], [('sep_conv_5x5', 0), ('sep_conv_5x5', 1), ('max_pool_3x3', 2)], [('sep_conv_5x5', 0), ('sep_conv_5x5', 1), ('max_pool_3x3', 2), ('max_pool_3x3', 3)], [('sep_conv_5x5', 0), ('sep_conv_5x5', 1), ('max_pool_3x3', 2), ('dil_conv_5x5', 3), ('skip_connect', 4)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 0), ('sep_conv_5x5', 1)], [('sep_conv_5x5', 0), ('sep_conv_5x5', 1), ('sep_conv_5x5', 2)], [('sep_conv_5x5', 0), ('sep_conv_5x5', 1), ('sep_conv_5x5', 2), ('max_pool_3x3', 3)], [('sep_conv_5x5', 0), ('sep_conv_5x5', 1), ('sep_conv_5x5', 2), ('sep_conv_5x5', 3), ('sep_conv_5x5', 4)]], reduce_concat=range(2, 6))
