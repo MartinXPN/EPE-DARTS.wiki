@@ -46,6 +46,7 @@ Genotype(normal=[[('max_pool_3x3', 0), ('max_pool_3x3', 1)], [('max_pool_3x3', 0
 
 # entmax4: https://wandb.ai/martin97/pruning/runs/a7t5k67e
 Genotype(normal=[[('max_pool_3x3', 0), ('max_pool_3x3', 1)], [('max_pool_3x3', 0), ('max_pool_3x3', 1), ('max_pool_3x3', 2)], [('sep_conv_3x3', 0), ('dil_conv_5x5', 1), ('max_pool_3x3', 2), ('skip_connect', 3)], [('sep_conv_3x3', 0), ('sep_conv_5x5', 1), ('max_pool_3x3', 2), ('skip_connect', 3), ('skip_connect', 4)]], normal_concat=range(2, 6), reduce=[[('max_pool_3x3', 0), ('sep_conv_5x5', 1)], [('sep_conv_3x3', 0), ('dil_conv_3x3', 1), ('max_pool_3x3', 2)], [('sep_conv_3x3', 0), ('sep_conv_5x5', 1), ('dil_conv_5x5', 2), ('sep_conv_5x5', 3)], [('sep_conv_3x3', 0), ('sep_conv_3x3', 1), ('max_pool_3x3', 2), ('sep_conv_5x5', 3), ('dil_conv_5x5', 4)]], reduce_concat=range(2, 6))
+# 82.030 https://wandb.ai/martin97/augment-epe-darts/runs/2p1nujab
 ```
 
 
