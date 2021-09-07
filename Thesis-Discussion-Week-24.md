@@ -28,3 +28,11 @@ seed2 => epoch 49 best 0.86292
 Genotype(normal=[[('sep_conv_3x3', 0), ('sep_conv_3x3', 1)], [('sep_conv_3x3', 0), ('sep_conv_5x5', 1)], [('skip_connect', 0), ('skip_connect', 2)], [('skip_connect', 0), ('sep_conv_3x3', 1)]], normal_concat=range(2, 6), reduce=[[('max_pool_3x3', 0), ('max_pool_3x3', 1)], [('max_pool_3x3', 0), ('skip_connect', 2)], [('skip_connect', 2), ('skip_connect', 3)], [('skip_connect', 2), ('max_pool_3x3', 0)]], reduce_concat=range(2, 6))
 
 ```
+
+
+# Baseline models with NAS-Bench-201 search space and CIFAR-10 dataset
+```python
+seed0 => epoch 49 best 0.85332
+Genotype(normal=[[('nor_conv_3x3', 1), ('skip_connect', 0)], [('skip_connect', 0), ('nor_conv_3x3', 1)], [('skip_connect', 0), ('nor_conv_3x3', 3)], [('skip_connect', 0), ('nor_conv_3x3', 1)]], normal_concat=range(2, 6), reduce=[[('skip_connect', 1), ('nor_conv_3x3', 0)], [('nor_conv_3x3', 2), ('nor_conv_3x3', 1)], [('nor_conv_3x3', 3), ('nor_conv_3x3', 1)], [('nor_conv_3x3', 4), ('nor_conv_3x3', 2)]], reduce_concat=range(2, 6))
+
+```
