@@ -50,4 +50,10 @@ Genotype(normal=[[('skip_connect', 0), ('nor_conv_3x3', 1)], [('skip_connect', 0
 
 seed1 => epoch 47 best 0.58504
 Genotype(normal=[[('nor_conv_3x3', 1), ('skip_connect', 0)], [('skip_connect', 0), ('nor_conv_3x3', 2)], [('skip_connect', 0), ('skip_connect', 1)], [('skip_connect', 0), ('skip_connect', 1)]], normal_concat=range(2, 6), reduce=[[('nor_conv_3x3', 0), ('nor_conv_3x3', 1)], [('nor_conv_3x3', 2), ('nor_conv_3x3', 0)], [('nor_conv_3x3', 3), ('nor_conv_3x3', 2)], [('nor_conv_3x3', 4), ('nor_conv_3x3', 2)]], reduce_concat=range(2, 6))
+
+seed2 => epoch 45 best 0.57748
+Genotype(normal=[[('skip_connect', 0), ('skip_connect', 1)], [('skip_connect', 0), ('nor_conv_3x3', 2)], [('skip_connect', 0), ('skip_connect', 1)], [('skip_connect', 0), ('skip_connect', 1)]], normal_concat=range(2, 6), reduce=[[('nor_conv_3x3', 0), ('nor_conv_3x3', 1)], [('nor_conv_3x3', 2), ('nor_conv_3x3', 0)], [('nor_conv_3x3', 3), ('nor_conv_3x3', 2)], [('nor_conv_3x3', 4), ('nor_conv_3x3', 3)]], reduce_concat=range(2, 6))
+
+seed3 => epoch 45 best 0.58512
+Genotype(normal=[[('nor_conv_3x3', 1), ('skip_connect', 0)], [('skip_connect', 0), ('nor_conv_3x3', 2)], [('skip_connect', 0), ('skip_connect', 1)], [('skip_connect', 0), ('skip_connect', 1)]], normal_concat=range(2, 6), reduce=[[('nor_conv_3x3', 0), ('nor_conv_3x3', 1)], [('nor_conv_3x3', 2), ('nor_conv_3x3', 0)], [('nor_conv_3x3', 3), ('nor_conv_3x3', 0)], [('nor_conv_3x3', 3), ('nor_conv_3x3', 4)]], reduce_concat=range(2, 6))
 ```
