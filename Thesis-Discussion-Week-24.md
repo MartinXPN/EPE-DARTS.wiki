@@ -1,4 +1,5 @@
 https://wandb.ai/martin97/baselines
+https://wandb.ai/martin97/baselines-full-train
 
 # Baseline models with DARTS search space and CIFAR-100 dataset:
 
