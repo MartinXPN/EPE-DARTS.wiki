@@ -93,4 +93,7 @@ Genotype(normal=[[('max_pool_3x3', 1), ('sep_conv_5x5', 0)], [('max_pool_3x3', 2
 seed1 => epoch 46 best 0.88720
 Genotype(normal=[[('max_pool_3x3', 1), ('sep_conv_5x5', 0)], [('max_pool_3x3', 2), ('max_pool_3x3', 1)], [('max_pool_3x3', 3), ('max_pool_3x3', 2)], [('max_pool_3x3', 3), ('max_pool_3x3', 2)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 1), ('sep_conv_5x5', 0)], [('sep_conv_5x5', 2), ('sep_conv_5x5', 1)], [('sep_conv_5x5', 3), ('sep_conv_5x5', 2)], [('max_pool_3x3', 4), ('max_pool_3x3', 3)]], reduce_concat=range(2, 6))
 
+
+seed2 => epoch 48 best 0.88260
+Genotype(normal=[[('max_pool_3x3', 1), ('sep_conv_5x5', 0)], [('max_pool_3x3', 2), ('max_pool_3x3', 1)], [('max_pool_3x3', 3), ('max_pool_3x3', 2)], [('max_pool_3x3', 3), ('max_pool_3x3', 2)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 1), ('sep_conv_5x5', 0)], [('sep_conv_5x5', 1), ('sep_conv_5x5', 2)], [('sep_conv_5x5', 2), ('sep_conv_3x3', 3)], [('sep_conv_5x5', 2), ('sep_conv_5x5', 4)]], reduce_concat=range(2, 6))
 ```
