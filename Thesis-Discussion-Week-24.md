@@ -97,3 +97,9 @@ Genotype(normal=[[('max_pool_3x3', 1), ('sep_conv_5x5', 0)], [('max_pool_3x3', 2
 seed2 => epoch 48 best 0.88260
 Genotype(normal=[[('max_pool_3x3', 1), ('sep_conv_5x5', 0)], [('max_pool_3x3', 2), ('max_pool_3x3', 1)], [('max_pool_3x3', 3), ('max_pool_3x3', 2)], [('max_pool_3x3', 3), ('max_pool_3x3', 2)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 1), ('sep_conv_5x5', 0)], [('sep_conv_5x5', 1), ('sep_conv_5x5', 2)], [('sep_conv_5x5', 2), ('sep_conv_3x3', 3)], [('sep_conv_5x5', 2), ('sep_conv_5x5', 4)]], reduce_concat=range(2, 6))
 ```
+
+
+# Entmax + Pruning with DARTS search space and CIFAR-100 dataset
+# Entmax + Pruning with DARTS search space and CIFAR-10 dataset
+# Entmax + Pruning + Single-level optimization with DARTS search space and CIFAR-100 dataset
+# Entmax + Pruning + Single-level optimization with DARTS search space and CIFAR-10 dataset
