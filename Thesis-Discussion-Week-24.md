@@ -81,6 +81,7 @@ Genotype(normal=[[('max_pool_3x3', 1), ('max_pool_3x3', 0)], [('max_pool_3x3', 2
 
 seed2 => epoch 48 best 0.60832
 Genotype(normal=[[('max_pool_3x3', 1), ('sep_conv_5x5', 0)], [('max_pool_3x3', 2), ('sep_conv_5x5', 0)], [('max_pool_3x3', 3), ('max_pool_3x3', 2)], [('skip_connect', 4), ('max_pool_3x3', 3)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 0), ('sep_conv_5x5', 1)], [('sep_conv_5x5', 1), ('sep_conv_5x5', 2)], [('sep_conv_5x5', 3), ('sep_conv_5x5', 2)], [('sep_conv_5x5', 3), ('sep_conv_5x5', 2)]], reduce_concat=range(2, 6))
+79.620 # https://wandb.ai/martin97/baselines-full-train/runs/1hasz6xj
 
 ```
 
@@ -88,6 +89,7 @@ Genotype(normal=[[('max_pool_3x3', 1), ('sep_conv_5x5', 0)], [('max_pool_3x3', 2
 ```python
 seed0 => epoch 46 best 0.88356
 Genotype(normal=[[('max_pool_3x3', 1), ('sep_conv_5x5', 0)], [('max_pool_3x3', 2), ('max_pool_3x3', 1)], [('max_pool_3x3', 3), ('max_pool_3x3', 2)], [('max_pool_3x3', 3), ('max_pool_3x3', 2)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 0), ('sep_conv_5x5', 1)], [('sep_conv_5x5', 2), ('sep_conv_5x5', 0)], [('max_pool_3x3', 3), ('sep_conv_5x5', 2)], [('max_pool_3x3', 4), ('max_pool_3x3', 3)]], reduce_concat=range(2, 6))
+95.980 # https://wandb.ai/martin97/baselines-full-train/runs/230khx3d
 
 
 seed1 => epoch 46 best 0.88720
