@@ -73,16 +73,17 @@ Genotype(normal=[[('nor_conv_3x3', 1), ('skip_connect', 0)], [('skip_connect', 0
 ```python
 seed0 => epoch 46 best 0.59360
 Genotype(normal=[[('max_pool_3x3', 1), ('max_pool_3x3', 0)], [('max_pool_3x3', 2), ('sep_conv_5x5', 0)], [('max_pool_3x3', 3), ('max_pool_3x3', 2)], [('skip_connect', 4), ('max_pool_3x3', 3)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 0), ('sep_conv_5x5', 1)], [('sep_conv_5x5', 2), ('sep_conv_5x5', 1)], [('sep_conv_5x5', 0), ('sep_conv_5x5', 3)], [('sep_conv_5x5', 4), ('max_pool_3x3', 3)]], reduce_concat=range(2, 6))
+79.680 # https://wandb.ai/martin97/baselines-full-train/runs/20l184z2
 
 
 seed1 => epoch 46 best 0.60212
 Genotype(normal=[[('max_pool_3x3', 1), ('max_pool_3x3', 0)], [('max_pool_3x3', 2), ('sep_conv_5x5', 0)], [('max_pool_3x3', 3), ('max_pool_3x3', 2)], [('skip_connect', 4), ('max_pool_3x3', 3)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 1), ('sep_conv_5x5', 0)], [('sep_conv_5x5', 2), ('sep_conv_5x5', 1)], [('sep_conv_5x5', 3), ('sep_conv_5x5', 2)], [('sep_conv_5x5', 4), ('sep_conv_5x5', 3)]], reduce_concat=range(2, 6))
+80.090 # https://wandb.ai/martin97/baselines-full-train/runs/3g49t5k1
 
 
 seed2 => epoch 48 best 0.60832
 Genotype(normal=[[('max_pool_3x3', 1), ('sep_conv_5x5', 0)], [('max_pool_3x3', 2), ('sep_conv_5x5', 0)], [('max_pool_3x3', 3), ('max_pool_3x3', 2)], [('skip_connect', 4), ('max_pool_3x3', 3)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 0), ('sep_conv_5x5', 1)], [('sep_conv_5x5', 1), ('sep_conv_5x5', 2)], [('sep_conv_5x5', 3), ('sep_conv_5x5', 2)], [('sep_conv_5x5', 3), ('sep_conv_5x5', 2)]], reduce_concat=range(2, 6))
 79.620 # https://wandb.ai/martin97/baselines-full-train/runs/1hasz6xj
-
 ```
 
 # Single-level optimization models with DARTS search space and CIFAR-10 dataset
@@ -94,14 +95,30 @@ Genotype(normal=[[('max_pool_3x3', 1), ('sep_conv_5x5', 0)], [('max_pool_3x3', 2
 
 seed1 => epoch 46 best 0.88720
 Genotype(normal=[[('max_pool_3x3', 1), ('sep_conv_5x5', 0)], [('max_pool_3x3', 2), ('max_pool_3x3', 1)], [('max_pool_3x3', 3), ('max_pool_3x3', 2)], [('max_pool_3x3', 3), ('max_pool_3x3', 2)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 1), ('sep_conv_5x5', 0)], [('sep_conv_5x5', 2), ('sep_conv_5x5', 1)], [('sep_conv_5x5', 3), ('sep_conv_5x5', 2)], [('max_pool_3x3', 4), ('max_pool_3x3', 3)]], reduce_concat=range(2, 6))
+95.940 # https://wandb.ai/martin97/baselines-full-train/runs/qolojh55
 
 
 seed2 => epoch 48 best 0.88260
 Genotype(normal=[[('max_pool_3x3', 1), ('sep_conv_5x5', 0)], [('max_pool_3x3', 2), ('max_pool_3x3', 1)], [('max_pool_3x3', 3), ('max_pool_3x3', 2)], [('max_pool_3x3', 3), ('max_pool_3x3', 2)]], normal_concat=range(2, 6), reduce=[[('sep_conv_5x5', 1), ('sep_conv_5x5', 0)], [('sep_conv_5x5', 1), ('sep_conv_5x5', 2)], [('sep_conv_5x5', 2), ('sep_conv_3x3', 3)], [('sep_conv_5x5', 2), ('sep_conv_5x5', 4)]], reduce_concat=range(2, 6))
+96.050 # https://wandb.ai/martin97/baselines-full-train/runs/vaoshgb6
 ```
 
 
-# Entmax + Pruning with DARTS search space and CIFAR-100 dataset
+# Entmax2 + Pruning with DARTS search space and CIFAR-100 dataset
+In progress
+
+# Entmax3 + Pruning with DARTS search space and CIFAR-100 dataset
+In progress
+
+# Entmax2 + Pruning + Single-level optimization with DARTS search space and CIFAR-100 dataset
+TODO
+
+# Entmax3 + Pruning + Single-level optimization with DARTS search space and CIFAR-100 dataset
+TODO
+
+
+
+
 # Entmax + Pruning with DARTS search space and CIFAR-10 dataset
-# Entmax + Pruning + Single-level optimization with DARTS search space and CIFAR-100 dataset
 # Entmax + Pruning + Single-level optimization with DARTS search space and CIFAR-10 dataset
+Are we sure we need the experiments with CIFAR-10? Maybe do only a single run?
