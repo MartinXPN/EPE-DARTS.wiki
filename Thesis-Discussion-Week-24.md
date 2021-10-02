@@ -121,12 +121,12 @@ best: Genotype(normal=[[('skip_connect', 0)], [], [('skip_connect', 0)], []], no
 seed1 => epoch 45 best 0.62848
 top2: Genotype(normal=[[('skip_connect', 1), ('skip_connect', 0)], [('skip_connect', 0), ('max_pool_3x3', 1)], [('skip_connect', 0), ('sep_conv_3x3', 1)], [('skip_connect', 0), ('sep_conv_3x3', 1)]], normal_concat=range(2, 6), reduce=[[('avg_pool_3x3', 0), ('sep_conv_5x5', 1)], [('skip_connect', 2), ('avg_pool_3x3', 0)], [('avg_pool_3x3', 0), ('skip_connect', 2)], [('skip_connect', 2), ('avg_pool_3x3', 0)]], reduce_concat=range(2, 6))
 best: Genotype(normal=[[('skip_connect', 0), ('skip_connect', 1)], [('skip_connect', 0)], [], []], normal_concat=range(2, 6), reduce=[[('avg_pool_3x3', 0)], [('avg_pool_3x3', 0), ('skip_connect', 2)], [('avg_pool_3x3', 0), ('skip_connect', 2), ('skip_connect', 3)], [('avg_pool_3x3', 0), ('avg_pool_3x3', 1), ('skip_connect', 2), ('skip_connect', 3)]], reduce_concat=range(2, 6))
+81.760 # https://wandb.ai/martin97/baselines-full-train/runs/2pyl9dof
 
 seed2 => epoch 46 best 0.61960
 top2: Genotype(normal=[[('skip_connect', 0), ('sep_conv_3x3', 1)], [('skip_connect', 0), ('sep_conv_3x3', 1)], [('max_pool_3x3', 0), ('dil_conv_3x3', 1)], [('skip_connect', 0), ('sep_conv_3x3', 1)]], normal_concat=range(2, 6), reduce=[[('max_pool_3x3', 0), ('max_pool_3x3', 1)], [('avg_pool_3x3', 0), ('dil_conv_3x3', 1)], [('avg_pool_3x3', 0), ('skip_connect', 2)], [('avg_pool_3x3', 0), ('avg_pool_3x3', 4)]], reduce_concat=range(2, 6))
 best: Genotype(normal=[[('skip_connect', 0)], [('skip_connect', 0)], [], []], normal_concat=range(2, 6), reduce=[[('max_pool_3x3', 0), ('max_pool_3x3', 1)], [('avg_pool_3x3', 0), ('dil_conv_3x3', 1), ('skip_connect', 2)], [('avg_pool_3x3', 0), ('skip_connect', 2), ('max_pool_3x3', 3)], [('avg_pool_3x3', 0), ('avg_pool_3x3', 4)]], reduce_concat=range(2, 6))
-
-
+82.870 # https://wandb.ai/martin97/baselines-full-train/runs/2krexf33
 ```
 
 # Entmax2 + Pruning + Single-level optimization with DARTS search space and CIFAR-100 dataset
