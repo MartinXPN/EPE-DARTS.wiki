@@ -133,7 +133,7 @@ best: Genotype(normal=[[('skip_connect', 0)], [('skip_connect', 0)], [], []], no
 TODO
 
 # Entmax3 + Pruning + Single-level optimization with DARTS search space and CIFAR-100 dataset
-TODO
+In progress...
 
 
 
