@@ -115,7 +115,7 @@ best: Genotype(normal=[[], [], [], []], normal_concat=range(2, 6), reduce=[[('av
 `Note: These are actually fake results because none of the top connections have significant weight compared to the "none" weight!`
 ```python
 seed0 => epoch 47 best 0.62772
-top2: Genotype(normal=[[('skip_connect', 0), ('max_pool_3x3', 1)], [('sep_conv_3x3', 1), ('sep_conv_3x3', 0)], [('skip_connect', 0), ('sep_conv_3x3', 1)], [('skip_connect', 0), ('sep_conv_5x5, 1)]], normal_concat=range(2, 6), reduce=[[('avg_pool_3x3', 0), ('skip_connect', 1)], [('skip_connect', 2), ('avg_pool_3x3', 0)], [('max_pool_3x3', 0), ('max_pool_3x3', 1)], [('skip_connect', 2), ('max_$ool_3x3', 1)]], reduce_concat=range(2, 6))
+top2: Genotype(normal=[[('skip_connect', 0), ('max_pool_3x3', 1)], [('sep_conv_3x3', 1), ('sep_conv_3x3', 0)], [('skip_connect', 0), ('sep_conv_3x3', 1)], [('skip_connect', 0), ('sep_conv_5x5', 1)]], normal_concat=range(2, 6), reduce=[[('avg_pool_3x3', 0), ('skip_connect', 1)], [('skip_connect', 2), ('avg_pool_3x3', 0)], [('max_pool_3x3', 0), ('max_pool_3x3', 1)], [('skip_connect', 2), ('max_pool_3x3', 1)]], reduce_concat=range(2, 6))
 best: Genotype(normal=[[('skip_connect', 0)], [], [('skip_connect', 0)], []], normal_concat=range(2, 6), reduce=[[('avg_pool_3x3', 0), ('skip_connect', 1)], [('avg_pool_3x3', 0), ('skip_connect', 2)], [('max_pool_3x3', 0), ('max_pool_3x3', 1)], [('max_pool_3x3', 0), ('max_pool_3x3', 1), ('skip_connect', 2)]], reduce_concat=range(2, 6))
 
 seed1 => epoch 45 best 0.62848
