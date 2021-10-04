@@ -114,6 +114,7 @@ best: Genotype(normal=[[], [], [], []], normal_concat=range(2, 6), reduce=[[('av
 seed2 => epoch 46 best 0.61900
 top2: Genotype(normal=[[('skip_connect', 0), ('sep_conv_3x3', 1)], [('skip_connect', 0), ('skip_connect', 2)], [('skip_connect', 0), ('skip_connect', 2)], [('skip_connect', 0), ('skip_connect', 2)]], normal_concat=range(2, 6), reduce=[[('avg_pool_3x3', 0), ('sep_conv_3x3', 1)], [('avg_pool_3x3', 0), ('skip_connect', 2)], [('avg_pool_3x3', 0), ('skip_connect', 3)], [('avg_pool_3x3', 0), ('skip_connect', 2)]], reduce_concat=range(2, 6))
 best: Genotype(normal=[[], [], [], []], normal_concat=range(2, 6), reduce=[[('avg_pool_3x3', 0)], [('avg_pool_3x3', 0)], [('avg_pool_3x3', 0)], [('avg_pool_3x3', 0), ('skip_connect', 2)]], reduce_concat=range(2, 6))
+79.790 # https://wandb.ai/martin97/baselines-full-train/runs/1cyiqrm0
 ```
 
 # Entmax3 + Pruning with DARTS search space and CIFAR-100 dataset
