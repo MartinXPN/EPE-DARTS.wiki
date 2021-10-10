@@ -109,7 +109,7 @@ Genotype(normal=[[('max_pool_3x3', 1), ('sep_conv_5x5', 0)], [('max_pool_3x3', 2
 seed0 => epoch 45 best 0.62296
 top2: Genotype(normal=[[('skip_connect', 0), ('skip_connect', 1)], [('skip_connect', 2), ('skip_connect', 0)], [('skip_connect', 2), ('skip_connect', 0)], [('skip_connect', 0), ('skip_connect', 2)]], normal_concat=range(2, 6), reduce=[[('avg_pool_3x3', 0), ('avg_pool_3x3', 1)], [('avg_pool_3x3', 0), ('avg_pool_3x3', 1)], [('avg_pool_3x3', 0), ('skip_connect', 2)], [('avg_pool_3x3', 0), ('avg_pool_3x3', 1)]], reduce_concat=range(2, 6))
 best: Genotype(normal=[[], [], [], []], normal_concat=range(2, 6), reduce=[[('avg_pool_3x3', 0), ('avg_pool_3x3', 1)], [('avg_pool_3x3', 0), ('avg_pool_3x3', 1)], [('avg_pool_3x3', 0), ('avg_pool_3x3', 1), ('skip_connect', 2)], [('avg_pool_3x3', 0), ('avg_pool_3x3', 1)]], reduce_concat=range(2, 6))
-In Progress... # https://wandb.ai/martin97/baselines-full-train/runs/3le5locw
+64.980 # https://wandb.ai/martin97/baselines-full-train/runs/3le5locw
 
 
 seed1 => epoch 44 best 0.59620
